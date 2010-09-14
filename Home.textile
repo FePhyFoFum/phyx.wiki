@@ -1,1 +1,3 @@
-Welcome to the phyx wiki!
+*phyx* is a series of tools written in C++ for (large) scale phylogenetics analyses.
+
+*phyx* is _not_ meant to supersede "phyutility":http://code.google.com/p/phyutility (although it may eventually).  
