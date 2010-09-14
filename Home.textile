@@ -1,3 +1,6 @@
 *phyx* is a series of tools written in C++ for (large) scale phylogenetics analyses.
 
-*phyx* is _not_ meant to supersede "phyutility":http://code.google.com/p/phyutility (although it may eventually).  
+*phyx* is _not_ meant to supersede "phyutility":http://code.google.com/p/phyutility (although it may eventually). Instead it it meant to perform analyses, not really data manipulation.
+
+Essentially, *phyx* is a set of programs that each perform a particular analysis. Some of the analyses include:
+* penalized likelihood calculation
