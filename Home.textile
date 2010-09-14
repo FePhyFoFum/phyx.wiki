@@ -3,4 +3,5 @@
 *phyx* is _not_ meant to supersede "phyutility":http://code.google.com/p/phyutility (although it may eventually). Instead it it meant to perform analyses, not really data manipulation.
 
 Essentially, *phyx* is a set of programs that each perform a particular analysis. Some of the analyses include:
-* penalized likelihood calculation
+* penalized likelihood divergence time calculation using a hybrid simulated annealing and derivative based optimization
+* differential rate calculation for continuous characters
