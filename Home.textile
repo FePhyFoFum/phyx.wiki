@@ -1,7 +1,1 @@
-*phyx* is a series of tools written in C++ for (large) scale phylogenetics analyses.
-
-*phyx* is _not_ meant to supersede "phyutility":http://code.google.com/p/phyutility (although it may eventually). Instead it it meant to perform analyses, not really data manipulation.
-
-Essentially, *phyx* is a set of programs that each perform a particular analysis. Some of the analyses include:
- * penalized likelihood divergence time calculation using a hybrid simulated annealing and derivative based optimization
- * differential rate calculation for continuous characters
+*phyx* is a series of tools written in C++ for command line phylogenetic procedures. The idea is to work like standard unix/gnu/linux command line tools complete with manpages, stdin, stdout, and one task per program. 
