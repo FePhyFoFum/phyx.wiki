@@ -3,3 +3,5 @@
 Documentation is just getting started. There are a couple pages to get started. Add comments or edit if you like. 
 
 "Code style":https://github.com/FePhyFoFum/phyx/wiki/Code-style
+
+"Program style":https://github.com/FePhyFoFum/phyx/wiki/Program-style
