@@ -6,13 +6,14 @@ phyx is coded in C++ to take advantage of some of the standard library and some 
 ## Files
 In general, the functions and descriptions should be written in .cpp files. For every .cpp file there should be a header .h file. 
 
-## Variable names 
+## Names
+### Variable names 
 Variable names should be lower case with underscores separating words. Member variables should have a trailing underscore. 
 
-## Class names (type names)
+### Class names (type names)
 Class names should by mixed case (MyClassName)
 
-## Function names
+### Function names
 Function names should be lower case with underscores separating words. 
 
 ## Comments
