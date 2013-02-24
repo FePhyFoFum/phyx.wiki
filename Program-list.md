@@ -3,8 +3,9 @@ Here is a list of the current programs in phyx. These will be made when you run 
 
 * **pxbd**: a birth death simulator
 * **pxconseq**: a consensus sequence constructor for an alignment
-* **pxmrca**: a mrca label maker
+* **pxmrca**: information about an mrca
 * **pxmrcacut**: a mrca cutter
+* **pxmrcaname**: a mrca label maker
 * **pxstrec**: a state reconstructor
 
 # Programs in development
