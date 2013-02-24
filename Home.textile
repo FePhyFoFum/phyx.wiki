@@ -1,5 +1,7 @@
 *phyx* is a series of tools written in C++ for command line phylogenetic procedures. The idea is to work like standard unix/gnu/linux command line tools complete with manpages, stdin, stdout, and one task per program. 
 
+A list of the current programs is "here":https://github.com/FePhyFoFum/phyx/wiki/Program-list. 
+
 Documentation is just getting started. There are a couple pages to get started. Add comments or edit if you like. 
 
 "Code style":https://github.com/FePhyFoFum/phyx/wiki/Code-style
