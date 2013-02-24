@@ -4,7 +4,8 @@ A list of the current programs is "here":https://github.com/FePhyFoFum/phyx/wiki
 
 Installation instructions are "here":https://github.com/FePhyFoFum/phyx/wiki/Installation 
 
-Documentation is just getting started. There are a couple pages to get started. Add comments or edit if you like. 
+## Information for programmers
+The goal for the code is to be approachable so that it is easy to add new functionality without too much effort. So class are kept simple and less abstract and methods are intended to be clear. Documentation is just getting started. There are a couple pages to get started. Add comments or edit if you like. 
 
 "Code style":https://github.com/FePhyFoFum/phyx/wiki/Code-style
 
