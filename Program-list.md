@@ -6,6 +6,7 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxmrca**: information about an mrca
 * **pxmrcacut**: a mrca cutter
 * **pxmrcaname**: a mrca label maker
+* **pxnni**: a nni changer
 * **pxstrec**: a state reconstructor
 
 # Programs in development
