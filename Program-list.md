@@ -13,5 +13,14 @@ Here is a list of the current programs in phyx. These will be made when you run 
 
 
 # Programs in development
+* **pxrr**: rerooting and unrooting trees
+* **pxrmtr**: pruning trees (like rm but for trees)
+* **pxrmsq**: pruning seqs (like rm but for seqs)
+* **pxlstr**: information about trees in a file (like ls but for a tree file)
+* **pxlssq**: information about seqs in a file (like ls but for a seq file)
+* **pxclsq**: cleanseqs (clean sites based on missing or amb data)
+* **pxnj**: a basic nj builder
+* **pxsw**: simple smith waterman
+* **pxnw**: simple needleman-wunsch
 
 # Programs in planning
