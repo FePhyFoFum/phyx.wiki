@@ -1,4 +1,4 @@
-*phyx* is a series of tools written in C++ for command line phylogenetic procedures. The idea is to work like standard unix/gnu/linux command line tools complete with manpages, stdin, stdout, and one task per program. 
+*phyx* is a series of tools written in C++ for command line phylogenetic procedures. The idea is to work like standard unix/gnu/linux command line tools complete with manpages, stdin, stdout, and one task per program. The default file types are always fasta and newick but there are converters for everything (and you can pipe them!).
 
 A list of the current programs is [here] (https://github.com/FePhyFoFum/phyx/wiki/Program-list).
 
