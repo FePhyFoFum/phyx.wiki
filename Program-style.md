@@ -26,12 +26,11 @@ written by Stephen A. Smith (blackrim)
 ```
 so please format accordingly. (Of course with you as the author or added to the author if you edit something). 
  
-
 ## Man pages
-Each program should have comprehensive man pages that are to be installed in the standard location. 
+If you do this as above, then manpages can be created automatically with `help2man` command. This will be added to the `Makefile.in` soon.
 
 ## File types
-The file types that we support in all programs, where relevant (not that we support tree files in sequence programs), include fasta, fastq, phylip (extended), nexus, nexml, and newick. 
+The file types that we support in all programs, where relevant (not that we support tree files in sequence programs), include fasta, fastq, phylip (extended), nexus, nexml (soon), and newick. For the most part, you don't have to specify the file as the programs should be detecting them. 
 
 ## Input/Output
-Because most people use files, input and output files need to be supported. However, we will also support stdin/stdout. 
+Because most people use files, input and output files need to be supported. However, we will also support stdin/stdout in every file so that things can be piped. For an example of how to do this check `pxfqfilt`. 
