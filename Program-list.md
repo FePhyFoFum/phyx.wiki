@@ -10,7 +10,9 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxnni**: a nni changer
 * **pxrevcomp**: a reverse complementor
 * **pxstrec**: a state reconstructor
-* **pxtofa**: a seq file converter to fasta
+* **pxstofa**: a seq file converter to fasta
+* **pxstophy**: a seq file converter to phylip
+* **pxstonex**: a seq file converter to nexus
 
 
 # Programs in development
