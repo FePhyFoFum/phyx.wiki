@@ -8,6 +8,7 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxmrcacut**: a mrca cutter
 * **pxmrcaname**: a mrca label maker
 * **pxnni**: a nni changer
+* **pxrevcomp**: a reverse complementor
 * **pxstrec**: a state reconstructor
 * **pxtofa**: a seq file converter to fasta
 
