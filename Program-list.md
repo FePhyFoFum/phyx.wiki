@@ -14,7 +14,6 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxstophy**: a seq file converter to phylip
 * **pxstonex**: a seq file converter to nexus
 
-
 # Programs in development
 * **pxrr**: rerooting and unrooting trees
 * **pxrmtr**: pruning trees (like rm but for trees)
@@ -25,5 +24,6 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxnj**: a basic nj builder
 * **pxsw**: simple smith waterman
 * **pxnw**: simple needleman-wunsch
+* **pxboot**: alignment bootstrap resampling
 
 # Programs in planning
