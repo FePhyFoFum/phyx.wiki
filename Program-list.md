@@ -14,6 +14,7 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxstofa**: a seq file converter to fasta
 * **pxstophy**: a seq file converter to phylip
 * **pxstonex**: a seq file converter to nexus
+* **pxseqsamp**: sequence alignment resampling (bootstrap or jackknife)
 
 # Programs in development
 * **pxrr**: rerooting and unrooting trees
@@ -24,7 +25,6 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxclsq**: cleanseqs (clean sites based on missing or amb data)
 * **pxnj**: a basic nj builder
 * **pxsw**: simple smith waterman
-* **pxboot**: alignment bootstrap resampling
 
 # Programs in planning
 * **pxtd**: tree-data; for a given alignment and tree, remove taxa not found in both
