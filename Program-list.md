@@ -2,6 +2,7 @@
 Here is a list of the current programs in phyx. These will be made when you run make or you can make an individual one if you run make <name>. 
 
 * **pxbd**: a birth death simulator
+* **pxboot**: sequence alignment resampling (bootstrap or jackknife)
 * **pxconseq**: a consensus sequence constructor for an alignment
 * **pxfqfilt**: a fastq filter given a mean quality
 * **pxmrca**: information about an mrca
@@ -14,7 +15,6 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxstofa**: a seq file converter to fasta
 * **pxstophy**: a seq file converter to phylip
 * **pxstonex**: a seq file converter to nexus
-* **pxseqsamp**: sequence alignment resampling (bootstrap or jackknife)
 
 # Programs in development
 * **pxrr**: rerooting and unrooting trees
