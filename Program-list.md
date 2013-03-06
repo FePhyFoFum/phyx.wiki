@@ -25,6 +25,6 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxclsq**: cleanseqs (clean sites based on missing or amb data)
 * **pxnj**: a basic nj builder
 * **pxsw**: simple smith waterman
+* **pxtrseq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 
 # Programs in planning
-* **pxtd**: tree-data; for a given alignment and tree, remove taxa not found in both
