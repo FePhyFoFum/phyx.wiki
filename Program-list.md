@@ -4,6 +4,7 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxbd**: a birth death simulator
 * **pxboot**: sequence alignment resampling (bootstrap or jackknife)
 * **pxconseq**: a consensus sequence constructor for an alignment
+* **pxcontrates**: a brownian and ou estimator
 * **pxfqfilt**: a fastq filter given a mean quality
 * **pxmrca**: information about an mrca
 * **pxmrcacut**: a mrca cutter
