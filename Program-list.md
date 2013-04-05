@@ -18,6 +18,7 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxstonex**: a seq file converter to nexus
 
 # Programs in development
+* **pxnprs**: calcuate a time calibrated tree with NPRS
 * **pxrr**: rerooting and unrooting trees
 * **pxrmtr**: pruning trees (like rm but for trees)
 * **pxrmsq**: pruning seqs (like rm but for seqs)
