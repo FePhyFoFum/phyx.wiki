@@ -11,6 +11,7 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxmrcaname**: a mrca label maker
 * **pxnni**: a nni changer
 * **pxnw**: simple needleman-wunsch
+* **pxsw**: simple smith waterman
 * **pxrevcomp**: a reverse complementor
 * **pxstrec**: a state reconstructor
 * **pxstofa**: a seq file converter to fasta
@@ -26,7 +27,6 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxlssq**: information about seqs in a file (like ls but for a seq file)
 * **pxclsq**: cleanseqs (clean sites based on missing or amb data)
 * **pxnj**: a basic nj builder
-* **pxsw**: simple smith waterman
 * **pxtrseq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 
 # Programs in planning
