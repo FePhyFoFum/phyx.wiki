@@ -17,7 +17,7 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxstofa**: a seq file converter to fasta
 * **pxstophy**: a seq file converter to phylip
 * **pxstonex**: a seq file converter to nexus
-* **pxseqrecode**: a sequence alignment decoder. Currently only to RY-coding, but more coming.
+* **pxseqrecode**: a sequence alignment recoder. Currently only to RY-coding, but more coming.
 
 # Programs in development
 * **pxnprs**: calcuate a time calibrated tree with NPRS
