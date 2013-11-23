@@ -1,5 +1,8 @@
 Installation instructions should be relatively straightforward. You will need autotools installed (if you are running a mac, that means the developer tools, if you are linux it means you need to have them from the package manager). 
 
+# Mac OS X notes
+Mac has become increasingly difficult to support at the command line with changes every version on location and standards for compilation tools. For 10.9, we have found that it is good to install gcc from [here] (http://hpc.sourceforge.net/) and [homebrew] (http://brew.sh/). With homebrew, you will probably need to install autoconf and cmake.
+
 # Dependencies
 ## NLopt
 Some of the programs in phyx use [NLopt] (http://ab-initio.mit.edu/wiki/index.php/NLopt). The code for this is included in the deps directory. To install this you can run ` ./configure --with-cxx --without-octave --without-matlab` and then `make` and `sudo make install`. These are the options that were used in the development of the programs. 
