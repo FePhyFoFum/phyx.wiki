@@ -18,12 +18,12 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxstophy**: a seq file converter to phylip
 * **pxstonex**: a seq file converter to nexus
 * **pxseqrecode**: a sequence alignment recoder. Currently only to RY-coding, but more coming.
+* **pxrr**: rerooting and unrooting trees
+* **pxrmt**: pruning trees (like rm but for trees)
 
 # Programs in development
 * **pxnprs**: calcuate a time calibrated tree with NPRS
-* **pxrr**: rerooting and unrooting trees
-* **pxrmtr**: pruning trees (like rm but for trees)
-* **pxrmsq**: pruning seqs (like rm but for seqs)
+* **pxrms**: pruning seqs (like rm but for seqs)
 * **pxlstr**: information about trees in a file (like ls but for a tree file)
 * **pxlssq**: information about seqs in a file (like ls but for a seq file)
 * **pxclsq**: cleanseqs (clean sites based on missing or amb data)
