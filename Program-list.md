@@ -29,5 +29,6 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxclsq**: cleanseqs (clean sites based on missing or amb data)
 * **pxnj**: a basic nj builder
 * **pxtrseq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
+* **pxgbdb**: a basic genbank database creator
 
 # Programs in planning
