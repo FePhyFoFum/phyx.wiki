@@ -30,6 +30,6 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxnj**: a basic nj builder
 * **pxtrseq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 * **pxgbdb**: a basic genbank database creator
-* **pxconcat**: an alignment concatenator
+* **pxconcat**: an alignment concatenator (JFW)
 
 # Programs in planning
