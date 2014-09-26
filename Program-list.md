@@ -26,7 +26,7 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxrms**: pruning seqs (like rm but for seqs)
 * **pxlstr**: information about trees in a file (like ls but for a tree file)
 * **pxlssq**: information about seqs in a file (like ls but for a seq file)
-* **pxclsq**: cleanseqs (clean sites based on missing or amb data)
+* **pxclsq**: cleanseqs (clean sites based on missing or amb data) (JFW)
 * **pxnj**: a basic nj builder
 * **pxtrseq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 * **pxgbdb**: a basic genbank database creator
