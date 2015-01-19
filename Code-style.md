@@ -35,6 +35,6 @@ The formatting of the code is intended to have consistency and readability.
 ### Spaces
 phyx uses spaces instead of tabs, and a tab should be 4 spaces. 
 ### Curly braces
-Always use curly braces, even when there is a one-liner conditional. Also, opening curly braces { don't need to be on a line of their own. 
+Always use curly braces, even when there is a one-liner conditional. Also, opening curly braces { shouldn't be to be on a line of their own. 
 ### Other formatting
 Unless it starts to get out of hand, for now, there don't need to be any other statements about style. However, if something comes up, it will be added here, so check back.
