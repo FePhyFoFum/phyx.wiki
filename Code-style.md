@@ -8,7 +8,7 @@ In general, the functions and descriptions should be written in .cpp files. For 
 
 ## Names
 ### Namespaces
-For the time being, the following will not be considered sacrilegious:
+For the time being, the following will _not_ be considered sacrilegious:
 
 using namespace std;
 
