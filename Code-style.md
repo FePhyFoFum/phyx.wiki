@@ -28,7 +28,7 @@ There should be a comment at the beginning of each file with the license and a d
 ### Function and class comments
 There should be comments before each function or class that describes the specific purpose of this code and the intended use. When the function is doing something that would be considered analysis, it would be helpful to record the citation that describes the method.
 ### TODO
-When there are elements of the code that need to be looked over or functionality that needs to be added, make not of this with a TODO comment. So basically, add the word TODO to the beginning of a // or /**/ comment.
+When there are elements of the code that need to be looked over or functionality that needs to be added, make note of this with a TODO comment. So basically, add the word TODO to the beginning of a // or /**/ comment.
 
 ## Formatting
 The formatting of the code is intended to have consistency and readability.
