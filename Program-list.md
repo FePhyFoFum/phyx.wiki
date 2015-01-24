@@ -31,5 +31,6 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxtrseq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 * **pxgbdb**: a basic genbank database creator
 * **pxconcat**: an alignment concatenator (JFW)
+* **pxcoal**: gene trees in species trees; simulation and probabilities. (JWB)
 
 # Programs in planning
