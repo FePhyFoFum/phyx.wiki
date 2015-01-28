@@ -1,7 +1,7 @@
 Installation instructions should be relatively straightforward. You will need autotools installed (if you are running a mac, that means the developer tools, if you are linux it means you need to have them from the package manager). 
 
 ## Mac OS X notes
-Mac has become increasingly difficult to support at the command line with changes every version on location and standards for compilation tools. For 10.9, we have found that it is good to install gcc from [here] (http://hpc.sourceforge.net/) and [homebrew] (http://brew.sh/). With homebrew, you will probably need to install autoconf and cmake.
+Mac has become increasingly difficult to support at the command line with changes every version on location and standards for compilation tools. For 10.9, we have found that it is good to install gcc from [here] (http://hpc.sourceforge.net/) and [homebrew] (http://brew.sh/). With homebrew, you will probably need to install autoconf and cmake. Since Mac now defaults to clang, and clang does not support OpenMP (used by phyx), it may be necessary to explicitly set the compiler to gcc.
 
 # Dependencies
 ## NLopt
@@ -12,8 +12,12 @@ Many of the likelihood calculations and linear algebra uses the [Armadillo] (htt
 
 # Compilation and installation
 In order to compile this, you will need to make the configure script. To do this, you run `autoconf`. Then you run `./configure`. This should go through and make sure that it can find nlopt_cxx (from the dependencies above) and armadillo (from the dependencies above). By default the ```g++``` compiler is used; to override this behaviour (say, to use icc instead), supply an argument to configure, e.g.:
-```
+```bash
 ./configure CXX=icc
+```
+Or, for Mac (because it links gcc to clang):
+```bash
+./configure CXX=g++-4.8
 ```
 Assuming that goes well (if it doesn't, you will get an error), you will have made a file called `Makefile`. 
 
