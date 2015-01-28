@@ -20,6 +20,7 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxseqrecode**: a sequence alignment recoder. Currently only to RY-coding, but more coming.
 * **pxrr**: rerooting and unrooting trees
 * **pxrmt**: pruning trees (like rm but for trees)
+* **pxconcat**: an alignment concatenator
 
 # Programs in development
 * **pxnprs**: calcuate a time calibrated tree with NPRS
@@ -30,7 +31,6 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxnj**: a basic nj builder
 * **pxtrseq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 * **pxgbdb**: a basic genbank database creator
-* **pxconcat**: an alignment concatenator (JFW)
 * **pxcoal**: gene trees in species trees; simulation and probabilities. (JWB)
 
 # Programs in planning
