@@ -25,6 +25,8 @@ Liscence GPLv2
 written by Stephen A. Smith (blackrim)
 ```
 so please format accordingly. (Of course with you as the author or added to the author if you edit something). 
+
+**Note**: ```getopt``` strictly only allows one argument per option. To allow an arbitrary number of arguments (say, specifying the input as: ```-s *.NEX```), see the hack [here](https://gist.github.com/josephwb/5c98e40ab2cba892c35b).
  
 ## Man pages
 If you do this as above, then manpages can be created automatically with `help2man` command. This will be added to the `Makefile.in` soon.
