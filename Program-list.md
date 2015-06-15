@@ -22,6 +22,7 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxrmt**: pruning trees (like rm but for trees)
 * **pxconcat**: an alignment concatenator
 * **pxclsq**: cleanseqs (clean sites based on missing or amb data)
+* **pxaatocdn**: converts AA alignment and unaligned nucleotide to codon alignment
 
 # Programs in development
 * **pxnprs**: calcuate a time calibrated tree with NPRS
