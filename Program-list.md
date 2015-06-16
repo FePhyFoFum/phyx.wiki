@@ -25,10 +25,10 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxaatocdn**: converts AA alignment and unaligned nucleotide to codon alignment
 * **pxupgma**: builds a basic upgma tree
 * **pxtlate**: Translate nucleotide sequences
+* **pxrms**: pruning seqs (like rm but for seqs)
 
 # Programs in development
 * **pxnprs**: calcuate a time calibrated tree with NPRS
-* **pxrms**: pruning seqs (like rm but for seqs)
 * **pxlstr**: information about trees in a file (like ls but for a tree file)
 * **pxlssq**: information about seqs in a file (like ls but for a seq file) (JWB)
 * **pxnj**: a basic nj builder
