@@ -26,12 +26,12 @@ Here is a list of the current programs in phyx. These will be made when you run 
 * **pxupgma**: builds a basic upgma tree
 * **pxtlate**: Translate nucleotide sequences
 * **pxrms**: pruning seqs (like rm but for seqs)
+* **pxnjoi**: Basic neighbor joining program
 
 # Programs in development
 * **pxnprs**: calcuate a time calibrated tree with NPRS
 * **pxlstr**: information about trees in a file (like ls but for a tree file)
 * **pxlssq**: information about seqs in a file (like ls but for a seq file) (JWB)
-* **pxnj**: a basic nj builder
 * **pxtrseq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 * **pxgbdb**: a basic genbank database creator
 * **pxcoal**: gene trees in species trees; simulation and probabilities. (JWB)
