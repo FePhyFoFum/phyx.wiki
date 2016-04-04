@@ -27,6 +27,13 @@ ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 * **pxrr**: rerooting and unrooting trees
 * **pxrmt**: pruning trees (like rm but for trees)
 * **pxconcat**: an alignment concatenator
+
+This is a concatenation program designed to rapidly concatenate thousands of files. An example would be if you have a folder with a mixture of files that end in .fa,.phy,.nexus you can run the following line.
+
+ex: ./pxconcat -s *.phy *.fa *.nexus -o concatenated.fa -p partitions.model
+
+This will create a file called concatenated.fa with the sequences concatenated in the order they would appear if you type ls on the command line. It will also create a partition file called partitions.model that can be used with RAxML.
+
 * **pxclsq**: cleanseqs (clean sites based on missing or amb data)
 * **pxaatocdn**: converts AA alignment and unaligned nucleotide to codon alignment
 * **pxupgma**: builds a basic upgma tree
