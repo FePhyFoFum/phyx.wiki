@@ -60,8 +60,15 @@ This is a translate programs that will take nucleotide sequences and translate t
 ./pxtlate -s nucleotide.fa -o translated.fa
 
 * **pxrms**: pruning seqs (like rm but for seqs)
-* **pxnjoi**: Basic neighbor joining program
+* **pxnj**: Basic neighbor joining program
+
+This is a basic neighbor joining program that will produce trees with the cannonical branch lengths, # of substitutions instead of substitutions per base pair. It allows for parallel processing and is designed to be extremely rapid in about to give a rough idea of what the final tree will come out to be before doing an ML or Bayesian analysis.
+
+./pxnj -s sequence_file.fa -o output_tree.tre -n # of procs
+
 * **pxseqgen**: Sequence simulation program
+
+This is a sequence simulator that allows the user to give a tree and specify a model of evolution and sequences will be generated.
 
 # Programs in development
 * **pxnprs**: calcuate a time calibrated tree with NPRS
