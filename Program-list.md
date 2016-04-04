@@ -28,18 +28,40 @@ ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 * **pxrmt**: pruning trees (like rm but for trees)
 * **pxconcat**: an alignment concatenator
 
-This is a concatenation program designed to rapidly concatenate thousands of files. An example would be if you have a folder with a mixture of files that end in .fa,.phy,.nexus you can run the following line.
+This is a concatenation program designed to rapidly concatenate thousands of files (~5 seconds on 2500 files using one processor). An example of how to run this would be if you have a folder with a mixture of files that end in .fa,.phy,.nexus you can run the following line.
 
 ex: ./pxconcat -s *.phy *.fa *.nexus -o concatenated.fa -p partitions.model
 
 This will create a file called concatenated.fa with the sequences concatenated in the order they would appear if you type ls on the command line. It will also create a partition file called partitions.model that can be used with RAxML.
 
 * **pxclsq**: cleanseqs (clean sites based on missing or amb data)
+
+This is a sequence alignment cleaning program, designed to help you rapidly remove ambiguous and missing data from an alignment file. The program requires you to specify a file you want cleaned and the propotion of data in the matrix you are ok with being ambiguous. An example would be if you want no missing data, you could run it as follows.
+
+./pxclsq -s file.fa -p 0.0 -o outfile.fa
+
 * **pxaatocdn**: converts AA alignment and unaligned nucleotide to codon alignment
+
+This is a program that lets you give an amino acid alignment and an unaligned nucleotide sequence. The nucleotide sequence will then be turned into a codon alignment based on the amino acid alignment. The sequences in the amino acid alignment do not need to be in the same order as the nucleotide file.
+
+./pxaatocdn -a aligned_aa.fa -n nucleotide.fa -o codon.fa
+
 * **pxupgma**: builds a basic upgma tree
+
+This is a basic upgma tree builder, definitely not for making publishable trees, it's here because their are not many out there and it's useful if you're teaching a phylogenetics class and need an example of one of the earliest ways trees were made. It also prints the distance matrix to the screen.
+
+./pxupgma -s Alignment.fa -o Tree.tre
+
+
 * **pxtlate**: Translate nucleotide sequences
+
+This is a translate programs that will take nucleotide sequences and translate them to their corresponding amino acid sequences. It uses the standard translation table.
+
+./pxtlate -s nucleotide.fa -o translated.fa
+
 * **pxrms**: pruning seqs (like rm but for seqs)
 * **pxnjoi**: Basic neighbor joining program
+* **pxseqgen**: Sequence simulation program
 
 # Programs in development
 * **pxnprs**: calcuate a time calibrated tree with NPRS
