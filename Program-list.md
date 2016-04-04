@@ -1,5 +1,6 @@
 # Current programs
 Here is a list of the current programs in phyx. These will be made when you run make or you can make an individual one if you run make <name>. 
+For the programs if you need help running them then start the program and type -h and it will print out a menu with the options and what the options are for.
 
 * **pxbd**: a birth death simulator
 * **pxboot**: sequence alignment resampling (bootstrap or jackknife)
