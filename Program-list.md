@@ -60,15 +60,31 @@ This is a translate programs that will take nucleotide sequences and translate t
 ./pxtlate -s nucleotide.fa -o translated.fa
 
 * **pxrms**: pruning seqs (like rm but for seqs)
+
+This program is designed to delete sequences from a file, through the input of a file with the sequences you wish to delete that are all on a separate line.
+
+./pxrms -s SeqFile.fa -r FileWithListToRemove.txt
+
 * **pxnj**: Basic neighbor joining program
 
-This is a basic neighbor joining program that will produce trees with the cannonical branch lengths, # of substitutions instead of substitutions per base pair. It allows for parallel processing and is designed to be extremely rapid in about to give a rough idea of what the final tree will come out to be before doing an ML or Bayesian analysis.
+This is a basic neighbor joining program that will produce trees with the cannonical branch lengths, # of substitutions instead of substitutions per base pair. It allows for parallel processing and is designed to be extremely rapid to give a rough idea of what the final tree will come out to be before doing an ML or Bayesian analysis.
 
 ./pxnj -s sequence_file.fa -o output_tree.tre -n # of procs
 
 * **pxseqgen**: Sequence simulation program
 
-This is a sequence simulator that allows the user to give a tree and specify a model of evolution and sequences will be generated.
+This is a sequence simulator that allows the user to give a tree and specify a model of evolution and sequences will be generated for that tree under the model. Some features are that it allows for the model of evolution to change at nodes along the tree using the (-m) option. The program also allows the user to specify rate variation through a value for the shape of the gamma distribution with the (-g) option and the user is able to specify the proportion of invariable sites the would like to include using the (-i) option. Other options can be found from the help menu by typing (-h) after the program.
+
+For multimodel simulations it is easiest to print out the node labels on your tree originally using the (-p) option.
+Once you know the nodes that you would like the model to change at you can specify these nodes on the input using the (-m) option. An example if you wanted two models of evolution on your tree one for the tree and one where it changes at node two, you would enter the command as follows.
+
+if the model you want for the tree is: (.33,.33,.33,.33,.33) where values correspond to (A<->C,A<->G,A<->T,C<->G,C<->T,G<->T)
+
+and the model you want to change to at node two is: (.30,.30,.20,.50,.40) where values correspond to (A<->C,A<->G,A<->T,C<->G,C<->T,G<->T)
+
+The command would be as follows
+
+./pxseqgen -t your_tree.tre -o outfile.txt -m .33,.33,.33,.33,.33,2,.3,.3,.2,.5,.4
 
 # Programs in development
 * **pxnprs**: calcuate a time calibrated tree with NPRS
