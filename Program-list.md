@@ -30,7 +30,7 @@ ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 
 This is a concatenation program designed to rapidly concatenate thousands of files (~5 seconds on 2500 files using one processor). An example of how to run this would be if you have a folder with a mixture of files that end in .fa,.phy,.nexus you can run the following line.
 
-ex: ./pxconcat -s *.phy *.fa *.nexus -o concatenated.fa -p partitions.model
+./pxconcat -s *.phy *.fa *.nexus -o concatenated.fa -p partitions.model
 
 This will create a file called concatenated.fa with the sequences concatenated in the order they would appear if you type ls on the command line. It will also create a partition file called partitions.model that can be used with RAxML.
 
