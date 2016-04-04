@@ -3,7 +3,8 @@ Here is a list of the current programs in phyx. These will be made when you run 
  
 For the programs if you need help running them then start the program and type -h and it will print out a menu with the options and what the options are for.
 
-If you would like to process a large number of files at once a simple command line for loop will let you do that. An example would be if you have a few thousand fasta files that you would like to remove all ambiguous data from, you can run a line of code such as this: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
+If you would like to process a large number of files at once a simple command line for loop will let you do that. An example would be if you have a few thousand fasta files that you would like to remove all ambiguous data from, you can run a line of code such as this.
+ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 
 * **pxbd**: a birth death simulator
 * **pxboot**: sequence alignment resampling (bootstrap or jackknife)
