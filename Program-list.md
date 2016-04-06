@@ -26,6 +26,11 @@ ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 * **pxseqrecode**: a sequence alignment recoder. Currently only to RY-coding, but more coming.
 * **pxrr**: rerooting and unrooting trees
 * **pxrmt**: pruning trees (like rm but for trees)
+ 
+this program is designed to take in a tree and prune tips from the tree that are not wanted, tips can be given either as a comma separated list or can be given in a file.
+
+./pxrmt -t tree.tre -n Unwantedtip1,Unwantedtip2 -o trimmedtree.tre
+
 * **pxconcat**: an alignment concatenator
 
 This is a concatenation program designed to rapidly concatenate thousands of files (~5 seconds on 2500 files using one processor). An example of how to run this would be if you have a folder with a mixture of files that end in .fa,.phy,.nexus you can run the following line.
