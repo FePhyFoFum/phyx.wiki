@@ -21,7 +21,13 @@ ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 * **pxrevcomp**: a reverse complementor
 * **pxstrec**: a state reconstructor
 * **pxstofa**: a seq file converter to fasta
+
+./pxstofa -s SequenceFile -o SequenceFile.fa
+
 * **pxstophy**: a seq file converter to phylip
+
+./pxstonex -s SequenceFile -o SequenceFile.phy
+
 * **pxstonex**: a seq file converter to nexus
 
 ./pxstonex -s SequenceFile -o SequenceFile.nex
