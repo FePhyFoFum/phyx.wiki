@@ -25,6 +25,11 @@ ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 * **pxstonex**: a seq file converter to nexus
 * **pxseqrecode**: a sequence alignment recoder. Currently only to RY-coding, but more coming.
 * **pxrr**: rerooting and unrooting trees
+
+This program is designed to re-root the trees based off of given outgroup(s). If not all the outgroups are found in the tree the program will re-root the tree based on the outgroups that are available. It provides a useful tool for re-rooting thousands of trees which can then be used for analyzing gene discordance across phylogenies.
+
+./pxrr -t tree.tre -g outgroup1,outgroup2 -o RerootedTree.tre
+
 * **pxrmt**: pruning trees (like rm but for trees)
  
 this program is designed to take in a tree and prune tips from the tree that are not wanted, tips can be given either as a comma separated list or can be given in a file.
