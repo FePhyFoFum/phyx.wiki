@@ -18,7 +18,15 @@ ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 * **pxnni**: a nni changer
 * **pxnw**: simple needleman-wunsch
 * **pxsw**: simple smith waterman
+
+This is a simple alignment program that performs an analysis of pairwise alignments using the Smith Waterman algorithm for all sequences in the file. It has the options of outputting the scores (-o) and the alignment (-a). The program also allows the user to input a matrix or uses EDNA for DNA and Blossum62 for AA as defaults.
+
+./pxsw -s unaligned file -o ScoresFile -a alignments -m matrix
+
 * **pxrevcomp**: a reverse complementor
+
+./pxrevcomp -s SequenceFile -o Reverse_complemented_SequenceFile.fa 
+
 * **pxstrec**: a state reconstructor
 * **pxstofa**: a seq file converter to fasta
 
