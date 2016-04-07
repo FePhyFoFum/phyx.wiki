@@ -15,6 +15,11 @@ This program takes in a tree file and prints out all the bipartitions that compo
 ./pxbp -t Tree.tre -o bipartitions
 
 * **pxboot**: sequence alignment resampling (bootstrap or jackknife)
+
+This program is designed to either run a bootstrap or a jackknife on the data. If a bootstrap is run then their is no need to specify an amount but for a jackknife the jackknife percentage must be specified with (-f) 
+
+./pxboot -s Alignment -o outfile
+
 * **pxconseq**: a consensus sequence constructor for an alignment
 * **pxcontrates**: a brownian and ou estimator
 * **pxfqfilt**: a fastq filter given a mean quality
