@@ -23,7 +23,15 @@ ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 * **pxstofa**: a seq file converter to fasta
 * **pxstophy**: a seq file converter to phylip
 * **pxstonex**: a seq file converter to nexus
-* **pxseqrecode**: a sequence alignment recoder. Currently only to RY-coding, but more coming.
+
+./pxstonex -s SequenceFile -o SequenceFile.nex
+
+* **pxrecode**: a sequence alignment recoder. Currently only to RY-coding, but more coming.
+
+Program is designed to recode nucleotide files to RY-coding.
+
+./pxrecode -s NucleotideFile.fa -o RecodedFile.fa
+
 * **pxrr**: rerooting and unrooting trees
 
 This program is designed to re-root the trees based off of given outgroup(s). If not all the outgroups are found in the tree the program will re-root the tree based on the outgroups that are available. It provides a useful tool for re-rooting thousands of trees which can then be used for analyzing gene discordance across phylogenies.
@@ -40,7 +48,7 @@ this program is designed to take in a tree and prune tips from the tree that are
 
 This is a concatenation program designed to rapidly concatenate thousands of files (~5 seconds on 2500 files using one processor). An example of how to run this would be if you have a folder with a mixture of files that end in .fa,.phy,.nexus you can run the following line.
 
-./pxconcat -s *.phy *.fa *.nexus -o concatenated.fa -p partitions.model
+./pxcat -s *.phy *.fa *.nexus -o concatenated.fa -p partitions.model
 
 This will create a file called concatenated.fa with the sequences concatenated in the order they would appear if you type ls on the command line. It will also create a partition file called partitions.model that can be used with RAxML.
 
