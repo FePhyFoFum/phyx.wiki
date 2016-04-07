@@ -17,6 +17,12 @@ ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 * **pxmrcaname**: a mrca label maker
 * **pxnni**: a nni changer
 * **pxnw**: simple needleman-wunsch
+
+This is a simple alignment program that performs an analysis of pairwise alignments using the Needleman Wunch algorithm for all sequences in the file. It has the options of outputting the scores (-o) and the alignment (-a). The program also allows the user to input a matrix or uses EDNA for DNA and Blossum62 for AA as defaults.
+
+./pxnw -s unaligned file -o ScoresFile -a alignments -m matrix
+
+
 * **pxsw**: simple smith waterman
 
 This is a simple alignment program that performs an analysis of pairwise alignments using the Smith Waterman algorithm for all sequences in the file. It has the options of outputting the scores (-o) and the alignment (-a). The program also allows the user to input a matrix or uses EDNA for DNA and Blossum62 for AA as defaults.
