@@ -138,6 +138,8 @@ and the model you want to change to at node two is: (.30,.30,.20,.50,.40) where 
 
 The command would be as follows
 
+./pxseqgen -t your_tree.tre -o outfile.txt -m A<->C,A<->G,A<->T,C<->G,C<->T,G<->T,Node#,A<->C,A<->G,A<->T,C<->G,C<->T,G<->T
+
 ./pxseqgen -t your_tree.tre -o outfile.txt -m .33,.33,.33,.33,.33,2,.3,.3,.2,.5,.4
 
 # Programs in development
