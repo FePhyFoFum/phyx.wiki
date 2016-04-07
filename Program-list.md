@@ -8,6 +8,11 @@ If you would like to process a large number of files at once a simple command li
 ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 
 * **pxbd**: a birth death simulator
+
+This program is a birth death simulator that allows the user to either specify the number of extant species (-e) or the simulation can be run for a given amount of time (-t). The simluator also allows for the incorporation of the taxa that have gone extinct.
+
+./pxbd -e 100 -s -b 1 -d .5 -o outputfile
+
 * **pxbp**: prints out bipartitions that make up the tree
 
 This program takes in a tree file and prints out all the bipartitions that compose the tree.
