@@ -8,6 +8,12 @@ If you would like to process a large number of files at once a simple command li
 ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 
 * **pxbd**: a birth death simulator
+* **pxbp**: prints out bipartitions that make up the tree
+
+This program takes in a tree file and prints out all the bipartitions that compose the tree.
+
+./pxbp -t Tree.tre -o bipartitions
+
 * **pxboot**: sequence alignment resampling (bootstrap or jackknife)
 * **pxconseq**: a consensus sequence constructor for an alignment
 * **pxcontrates**: a brownian and ou estimator
