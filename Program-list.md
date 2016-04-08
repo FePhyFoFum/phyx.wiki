@@ -7,6 +7,10 @@ If you would like to process a large number of files at once a simple command li
 
 ex: for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
 
+The programs can also automatically pipe the output of one into another the input of another. An example of this could be to take the aligned amino acid sequences and guide that to align nucleotide sequences, then clean the file, then create a quick neighbor joining tree using 3 processors.
+
+./pxaatocdn -a AminoAcid.fa -n Nucleotide.fa | ./pxclsq -p 0.0 | ./pxnj -n 3 -o output_tree.tre
+
 * **pxbd**: a birth death simulator
 
 This program is a birth death simulator that allows the user to either specify the number of extant species (-e) or the simulation can be run for a given amount of time (-t). The simluator also allows for the incorporation of the taxa that have gone extinct.
