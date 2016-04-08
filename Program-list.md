@@ -33,7 +33,9 @@ This program is designed to either run a bootstrap or a jackknife on the data. I
 * **pxmrcaname**: a mrca label maker
 * **pxnni**: a nni changer
 
-This is a basic nearest neighbor interchange program.
+This is a basic nearest neighbor interchange program. Currently the program works by taking input from the first argument but a menu will soon be added.
+
+./pxnni TreeFile.tre
 
 * **pxnw**: simple needleman-wunsch
 
