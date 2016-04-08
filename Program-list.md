@@ -32,6 +32,9 @@ This program is designed to either run a bootstrap or a jackknife on the data. I
 * **pxmrcacut**: a mrca cutter
 * **pxmrcaname**: a mrca label maker
 * **pxnni**: a nni changer
+
+This is a basic nearest neighbor interchange program.
+
 * **pxnw**: simple needleman-wunsch
 
 This is a simple alignment program that performs an analysis of pairwise alignments using the Needleman Wunch algorithm for all sequences in the file. It has the options of outputting the scores (-o) and the alignment (-a). The program also allows the user to input a matrix or uses EDNA for DNA and Blossum62 for AA as defaults.
