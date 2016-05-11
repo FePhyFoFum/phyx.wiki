@@ -25,7 +25,7 @@ This program takes in a tree file and prints out all the bipartitions that compo
 ```
 * **pxboot**: sequence alignment resampling (bootstrap or jackknife)
 
-This program is designed to either run a bootstrap or a jackknife on the data. If a bootstrap is run then their is no need to specify an amount but for a jackknife the jackknife percentage must be specified with (-f) 
+This program is designed to either run a bootstrap or a jackknife on the data. If a bootstrap is run then there is no need to specify an amount but for a jackknife the jackknife percentage must be specified with (-f) 
 ```
 ./pxboot -s Alignment -o outfile
 ```
@@ -111,7 +111,7 @@ This is a program that lets you give an amino acid alignment and an unaligned nu
 ```
 * **pxupgma**: builds a basic upgma tree
 
-This is a basic upgma tree builder, definitely not for making publishable trees, it's here because their are not many out there and it's useful if you're teaching a phylogenetics class and need an example of one of the earliest ways trees were made. It also prints the distance matrix to the screen.
+This is a basic upgma tree builder, definitely not for making publishable trees, it's here because there are not many out there and it's useful if you're teaching a phylogenetics class and need an example of one of the earliest ways trees were made. It also prints the distance matrix to the screen.
 ```
 ./pxupgma -s Alignment.fa -o Tree.tre
 ```
