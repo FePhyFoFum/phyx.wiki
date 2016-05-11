@@ -157,6 +157,6 @@ The command would be as follows
 * **pxlssq**: information about seqs in a file (like ls but for a seq file) (JWB)
 * **pxtrseq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 * **pxgbdb**: a basic genbank database creator
-* **pxcoal**: gene trees in species trees; simulation and probabilities. (JWB)
 
 # Programs in planning
+* **pxcoal**: gene trees in species trees; simulation and probabilities. (JWB)
