@@ -59,6 +59,11 @@ This is a simple alignment program that performs an analysis of pairwise alignme
 ./pxrevcomp -s SequenceFile -o Reverse_complemented_SequenceFile.fa 
 ```
 * **pxstrec**: a state reconstructor
+
+This is a program that does some ancestral state reconstruction and stochastic mapping of categorical characters. There are a number of options and the requirement for a control file. The control file can be as simple as `ancstates = _all_` which designates that you want ancestral states calculated for each node. The can then be output on a tree in a file given by an `-o FILE` option. If you only want to look at particular nodes, these can be designated in the control with the `mrca = MRCANAME tipid1 tipid2`. Then the MRCANAME can be given at the `ancstates = MRCANAME`. If you would like stochastic mapping with the time in the state mapped you can use the same format but instead of `ancstates` you would put `stochtime`. For stochastic number of events `stochnumber` or ``stochnumber_any`. For the stochastic mapping, you will need to designate an MRCA or MRCAs (not _all_). Multiple can be separated by commas or spaces. You can output these to a file with `-n` for number of events, `-a` for the total number of events, and `-m` for the duration. 
+
+`pxstrec -d test.data-t test.tre -c config -o test.tre.anc`
+ 
 * **pxstofa**: a seq file converter to fasta
 ```
 ./pxstofa -s SequenceFile -o SequenceFile.fa
