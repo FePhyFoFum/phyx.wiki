@@ -155,7 +155,7 @@ The command would be as follows
 ```
 ./pxseqgen -t your_tree.tre -o outfile.txt -m A<->C,A<->G,A<->T,C<->G,C<->T,G<->T,Node#,A<->C,A<->G,A<->T,C<->G,C<->T,G<->T
 
-./pxseqgen -t your_tree.tre -o outfile.txt -m .33,.33,.33,.33,.33,2,.3,.3,.2,.5,.4
+./pxseqgen -t your_tree.tre -o outfile.txt -m .33,.33,.33,.33,.33,.33,2,.3,.3,.2,.5,.4,.2
 ```
 # Programs in development
 * **pxnprs**: calcuate a time calibrated tree with NPRS
