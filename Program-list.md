@@ -164,8 +164,7 @@ The command would be as follows
 ./pxseqgen -t your_tree.tre -o outfile.txt -m .33,.33,.33,.33,.33,.33,2,.3,.3,.2,.5,.4,.2
 ```
 # Programs in development
-* **pxnprs**: calcuate a time calibrated tree with NPRS
-* **pxlstr**: information about trees in a file (like ls but for a tree file)
+* **pxnprs**: calculate a time calibrated tree with NPRS
 * **pxlssq**: information about seqs in a file (like ls but for a seq file) (JWB)
 * **pxtrseq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 * **pxgbdb**: a basic genbank database creator
