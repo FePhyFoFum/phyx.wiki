@@ -1,7 +1,7 @@
 # Current programs
 Here is a list of the current programs in phyx. These will be made when you run make or you can make an individual one if you run make <name>.
  
-For the programs if you need help running them then start the program and type -h and it will print out a menu with the options and what the options are for.
+For the programs if you need help running them then start the program and type `-h` and it will print out a menu with the options and what the options are for.
 
 If you would like to process a large number of files at once a simple command line for loop will let you do that. An example would be if you have a few thousand fasta files that you would like to remove all ambiguous data from, you can run a line of code such as this:
 ```
@@ -19,7 +19,7 @@ Fit a diversification model to an ultrametric tree. Model is controlled by the `
 ```
 * **pxbdsim**: a birth death simulator
 
-This program is a birth death simulator that allows the user to either specify the number of extant species (-e) or the simulation can be run for a given amount of time (-t). The simulator also allows for the incorporation of the taxa that have gone extinct (via the `-s` flag).
+This program is a birth death simulator that allows the user to either specify the number of extant species (`-e`) or the simulation can be run for a given amount of time (`-t`). The simulator also allows for the incorporation of the taxa that have gone extinct (via the `-s` flag).
 ```
 ./pxbdsim -e 100 -s -b 1 -d .5 -o outputfile
 ```
@@ -32,7 +32,7 @@ This program takes in a tree file and prints out all the bipartitions that compo
 * **pxbpseq**: prints out bipartions from a sequence file
 * **pxboot**: sequence alignment resampling (bootstrap or jackknife)
 
-This program is designed to either run a bootstrap or a jackknife on the data. If a bootstrap is run then there is no need to specify an amount but for a jackknife the jackknife percentage must be specified with (-f) 
+This program is designed to either run a bootstrap or a jackknife on the data. If a bootstrap is run then there is no need to specify an amount but for a jackknife the jackknife percentage must be specified with (`-f`) 
 ```
 ./pxboot -s Alignment -o outfile
 ```
@@ -56,7 +56,7 @@ This is a basic nearest neighbor interchange program. Takes in a newick or nexus
 ```
 * **pxnw**: simple needleman-wunsch
 
-This is a simple alignment program that performs an analysis of pairwise alignments using the Needleman Wunch algorithm for all sequences in the file. It has the options of outputting the scores (-o) and the alignment (-a). The program also allows the user to input a matrix or uses EDNA for DNA and Blossum62 for AA as defaults.
+This is a simple alignment program that performs an analysis of pairwise alignments using the Needleman Wunch algorithm for all sequences in the file. It has the options of outputting the scores (`-o`) and the alignment (`-a`). The program also allows the user to input a matrix or uses EDNA for DNA and Blossum62 for AA as defaults.
 ```
 ./pxnw -s unaligned file -o ScoresFile -a alignments -m matrix
 ```
@@ -154,10 +154,10 @@ This is a basic neighbor joining program that will produce trees with the cannon
 ```
 * **pxseqgen**: Sequence simulation program
 
-This is a sequence simulator that allows the user to give a tree and specify a model of evolution and sequences will be generated for that tree under the model. Some features are that it allows for the model of evolution to change at nodes along the tree using the (-m) option. The program also allows the user to specify rate variation through a value for the shape of the gamma distribution with the (-g) option and the user is able to specify the proportion of invariable sites the would like to include using the (-i) option. Other options can be found from the help menu by typing (-h) after the program.
+This is a sequence simulator that allows the user to give a tree and specify a model of evolution and sequences will be generated for that tree under the model. Some features are that it allows for the model of evolution to change at nodes along the tree using the (`-m`) option. The program also allows the user to specify rate variation through a value for the shape of the gamma distribution with the (`-g`) option and the user is able to specify the proportion of invariable sites the would like to include using the (`-i`) option. Other options can be found from the help menu by typing (`-h`) after the program.
 
-For multimodel simulations it is easiest to print out the node labels on your tree originally using the (-p) option.
-Once you know the nodes that you would like the model to change at you can specify these nodes on the input using the (-m) option. An example if you wanted two models of evolution on your tree one for the tree and one where it changes at node two, you would enter the command as follows.
+For multimodel simulations it is easiest to print out the node labels on your tree originally using the (`-p`) option.
+Once you know the nodes that you would like the model to change at you can specify these nodes on the input using the (`-m`) option. An example if you wanted two models of evolution on your tree one for the tree and one where it changes at node two, you would enter the command as follows.
 
 if the model you want for the tree is: (.33,.33,.33,.33,.33) where values correspond to (A<->C,A<->G,A<->T,C<->G,C<->T,G<->T)
 
