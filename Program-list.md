@@ -85,13 +85,13 @@ Program is designed to recode nucleotide files to RY-coding.
 ```
 * **pxrr**: rerooting and unrooting trees
 
-This program is designed to re-root the trees based off of given outgroup(s). If not all the outgroups are found in the tree the program will re-root the tree based on the outgroups that are available. It provides a useful tool for re-rooting thousands of trees which can then be used for analyzing gene discordance across phylogenies.
+By default this program re-roots the trees based off of given outgroup(s) (alternatively, trees can be un-rooted through using the `-u` flag). If not all the outgroups are found in the tree the program will re-root the tree based on the outgroups that are available. It provides a useful tool for re-rooting thousands of trees which can then be used for analyzing gene discordance across phylogenies.
 ```
 ./pxrr -t tree.tre -g outgroup1,outgroup2 -o RerootedTree.tre
 ```
 * **pxrmt**: pruning trees (like rm but for trees)
  
-this program is designed to take in a tree and prune tips from the tree that are not wanted, tips can be given either as a comma separated list or can be given in a file.
+This program is designed to take in a tree and prune tips from the tree that are not wanted, tips can be given either as a comma separated list or can be given in a file.
 ```
 ./pxrmt -t tree.tre -n Unwantedtip1,Unwantedtip2 -o trimmedtree.tre
 ```
