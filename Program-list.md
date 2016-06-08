@@ -63,7 +63,7 @@ This is a simple alignment program that performs an analysis of pairwise alignme
 
 * **pxsw**: simple smith waterman
 
-This is a simple alignment program that performs an analysis of pairwise alignments using the Smith Waterman algorithm for all sequences in the file. It has the options of outputting the scores (-o) and the alignment (-a). The program also allows the user to input a matrix or uses EDNA for DNA and Blossum62 for AA as defaults.
+This is a simple alignment program that performs an analysis of pairwise alignments using the Smith Waterman algorithm for all sequences in the file. It has the options of outputting the scores (`-o`) and the alignment (`-a`). The program also allows the user to input a matrix or uses EDNA for DNA and Blossum62 for AA as defaults.
 ```
 ./pxsw -s unaligned file -o ScoresFile -a alignments -m matrix
 ```
