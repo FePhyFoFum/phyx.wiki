@@ -33,6 +33,12 @@ This program is designed to either run a bootstrap or a jackknife on the data. I
 * **pxconseq**: a consensus sequence constructor for an alignment
 * **pxcontrates**: a brownian and ou estimator
 * **pxfqfilt**: a fastq filter given a mean quality
+* **pxlstr**: information about trees in a file (like ls but for a tree file)
+
+Prints summary information about trees, including whether it is rooted/binary/ultrametric, number of terminals, tree length, etc.
+```
+./pxlstr -t tree.tre
+```
 * **pxmrca**: information about an mrca
 * **pxmrcacut**: a mrca cutter
 * **pxmrcaname**: a mrca label maker
