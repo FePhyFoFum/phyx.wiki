@@ -11,11 +11,17 @@ The programs can also automatically pipe the output of one into another the inpu
 ```
 ./pxaatocdn -a AminoAcid.fa -n Nucleotide.fa || ./pxclsq -p 0.0 || ./pxnj -n 3 -o output_tree.tre
 ```
-* **pxbd**: a birth death simulator
+* **pxbdfit**: diversification model inference
 
-This program is a birth death simulator that allows the user to either specify the number of extant species (-e) or the simulation can be run for a given amount of time (-t). The simluator also allows for the incorporation of the taxa that have gone extinct.
+Fit a diversification model to an ultrametric tree. Model is controlled by the `-m` flag, either "bd" (default) or "yule". Returns model parameters (b, d, r, e), likelihood, aic, and tree statistics.
 ```
-./pxbd -e 100 -s -b 1 -d .5 -o outputfile
+./pxbdfit -t tree.tre -m "yule"
+```
+* **pxbdsim**: a birth death simulator
+
+This program is a birth death simulator that allows the user to either specify the number of extant species (-e) or the simulation can be run for a given amount of time (-t). The simulator also allows for the incorporation of the taxa that have gone extinct (via the `-s` flag).
+```
+./pxbdsim -e 100 -s -b 1 -d .5 -o outputfile
 ```
 * **pxbp**: prints out bipartitions that make up the tree
 
