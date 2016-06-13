@@ -17,7 +17,7 @@ In order to compile this, you will need to make the configure script. To do this
 ```
 Or, for Mac (because it links gcc to clang):
 ```bash
-./configure CXX=g++-4.8
+./configure CXX=/usr/local/bin/g++-5
 ```
 Assuming that goes well (if it doesn't, you will get an error), you will have made a file called `Makefile`. 
 
