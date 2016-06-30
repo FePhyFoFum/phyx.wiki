@@ -21,4 +21,4 @@ Or, for Mac (because it links gcc to clang):
 ```
 Assuming that goes well (if it doesn't, you will get an error), you will have made a file called `Makefile`. 
 
-In order to make all the programs you simply run `make`. To have them installed in `/usr/bin` you can then run `sudo make install`. 
+In order to make all the programs you simply run `make`. To have them installed in `/usr/local/bin` you can then run `sudo make install`. 
