@@ -30,4 +30,4 @@ Note that the shortcut `$HOME` can be used to simplify things if the install loc
 
 Assuming that goes well (if it doesn't, you will get an error), you will have made a file called `Makefile`. 
 
-In order to make all the programs you simply run `make`. To have them installed in `/usr/local/bin` you can then run `sudo make install`. 
+In order to make all the programs you simply run `make`. To have them installed on your system you can then run `sudo make install`. 
