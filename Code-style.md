@@ -9,9 +9,9 @@ In general, the functions and descriptions should be written in .cpp files. For 
 ## Names
 ### Namespaces
 For the time being, the following will _not_ be considered sacrilegious:
-
+```
 using namespace std;
-
+```
 ### Variable names 
 Variable names should be lower case with underscores separating words. Member variables should have a trailing underscore. 
 
