@@ -1,7 +1,9 @@
 # Current programs
 Here is a list of the current programs in phyx. These will be made when you run make or you can make an individual one if you run make <name>.
  
-For the programs if you need help running them then start the program and type `-h` and it will print out a menu with the options and what the options are for.
+For the programs if you need help running them then start the program and type `-h` and it will print out a menu with the options and what the options are for. Program version information can be obtained by using the `V` flag (note uppercase; lowercase `v` is typically for more verbose output).
+
+A few notes on default behaviour. First, as with standard unix programs, output files are overwritten without warning, so it is important to be aware of this. Second, most programs that produce output do so to a default format: newick for trees, and fasta for sequences. However, these can always be piped to a subsequent program to change the format (see below).
 
 If you would like to process a large number of files at once a simple command line for loop will let you do that. An example would be if you have a few thousand fasta files that you would like to remove all ambiguous data from, you can run a line of code such as this:
 ```
