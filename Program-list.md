@@ -42,6 +42,7 @@ This program is designed to either run a bootstrap or a jackknife on the data. I
 * **pxcontrates**: a brownian and ou estimator
 * **pxfqfilt**: a fastq filter given a mean quality
 * **pxlog**: a MCMC log manipulator/concatenator
+
 Resamples parameter or tree MCMC samples using some burnin and thinning across an arbitrary number of log files. NOTE: resampling parameters are in terms of number of samples, _not_ number of generations.
 ```
 ./pxlog -t tree_files -b some_burnin -n some_thinning
