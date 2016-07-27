@@ -41,6 +41,11 @@ This program is designed to either run a bootstrap or a jackknife on the data. I
 * **pxconsq**: a consensus sequence constructor for an alignment
 * **pxcontrates**: a brownian and ou estimator
 * **pxfqfilt**: a fastq filter given a mean quality
+* **pxlog**: a MCMC log manipulator/concatenator
+Resamples parameter or tree MCMC samples using some burnin and thinning across an arbitrary number of log files. NOTE: resampling parameters are in terms of number of samples, _not_ number of generations.
+```
+./pxlog -t tree_files -b some_burnin -n some_thinning
+```
 * **pxlstr**: information about trees in a file (like ls but for a tree file)
 
 Prints summary information about trees, including whether it is rooted/binary/ultrametric, number of terminals, tree length, etc.
