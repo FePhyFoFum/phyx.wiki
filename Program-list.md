@@ -1,7 +1,7 @@
 # Current programs
 Here is a list of the current programs in phyx. These will be made when you run make or you can make an individual one if you run make <name>.
  
-For the programs if you need help running them then start the program and type `-h` and it will print out a menu with the options and what the options are for. Program version information can be obtained by using the `V` flag (note uppercase; lowercase `v` is typically for more verbose output).
+For the programs if you need help running them then start the program and type `-h` and it will print out a menu with the options and what the options are for. Program version information can be obtained by using the `-V` flag (note uppercase; lowercase `-v` is typically reserved for more verbose output).
 
 A few notes on default behaviour. First, as with standard unix programs, output files are overwritten without warning, so it is important to be aware of this. Second, most programs that produce output do so to a default format: newick for trees, and fasta for sequences. However, these can always be piped to a subsequent program to change the format (see below).
 
@@ -43,7 +43,11 @@ This program is designed to either run a bootstrap or a jackknife on the data. I
 * **pxfqfilt**: a fastq filter given a mean quality
 * **pxlog**: a MCMC log manipulator/concatenator
 
-Resamples parameter or tree MCMC samples using some burnin and thinning across an arbitrary number of log files. NOTE: resampling parameters are in terms of number of samples, _not_ number of generations.
+Resamples parameter or tree MCMC samples using some burnin and thinning across an arbitrary number of log files. NOTE: resampling parameters are in terms of number of samples, _not_ number of generations. To determine the attributes of the log files, you can first use the `-i` (`--info`) flag:
+```
+./pxlog -t tree_files -i
+```
+and then sample accordingly:
 ```
 ./pxlog -t tree_files -b some_burnin -n some_thinning
 ```
