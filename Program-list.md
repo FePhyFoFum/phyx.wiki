@@ -125,7 +125,7 @@ This program is designed to take in a tree and prune tips from the tree that are
 ```
 ./pxrmt -t tree_file -n unwantedtip1,unwantedtip2 -o pruned_tree
 ```
-* **pxconcat**: an alignment concatenator
+* **pxcat**: an alignment concatenator
 
 This is a concatenation program designed to rapidly concatenate thousands of files (~5 seconds on 2500 files using one processor). An example of how to run this would be if you have a folder with a mixture of files that end in .fa, .phy, and .nexus you can run the following line.
 ```
