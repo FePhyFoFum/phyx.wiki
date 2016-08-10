@@ -107,6 +107,10 @@ pxstrec -d test.data-t tree_file -c config -o test.tre.anc
 ```
 ./pxstonex -s alignment_file -o alignment_file.nex
 ```
+* ** pxttonew**: a tree file converter to newick
+```
+./pxttonew -t tree_file -o newick_tree.tre
+```
 * **pxrecode**: a sequence alignment recoder. Currently only to RY-coding, but more coming.
 
 Program is designed to recode nucleotide files to RY-coding.
