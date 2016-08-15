@@ -117,6 +117,10 @@ Program is designed to recode nucleotide files to RY-coding.
 ```
 ./pxrecode -s nucleotide_alignment -o recoded_file.fa
 ```
+* **pxvcftofa**: convert vcf file to fasta alignment
+```
+./pxvcftofa -s vcf_file -o alignment_file.fa
+```
 * **pxrr**: rerooting and unrooting trees
 
 By default this program re-roots the trees based off of given outgroup(s) (alternatively, trees can be un-rooted through using the `-u` flag). If not all the outgroups are found in the tree the program will re-root the tree based on the outgroups that are available. It provides a useful tool for re-rooting thousands of trees which can then be used for analyzing gene discordance across phylogenies.
@@ -155,7 +159,6 @@ This is a basic upgma tree builder, definitely not for making publishable trees,
 ```
 ./pxupgma -s alignment -o output_tree_file
 ```
-
 * **pxtlate**: Translate nucleotide sequences
 
 This is a translate programs that will take nucleotide sequences and translate them to their corresponding amino acid sequences. It uses the standard translation table.
