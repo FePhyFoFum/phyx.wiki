@@ -95,15 +95,15 @@ This is a program that does some ancestral state reconstruction and stochastic m
 ```
 pxstrec -d test.data-t tree_file -c config -o test.tre.anc
 ```
-* **pxstofa**: a seq file converter to fasta
+* **pxstofa**: a seq file converter to fasta (force to uppercase with `-u` argument)
 ```
 ./pxstofa -s alignment_file -o alignment_file.fa
 ```
-* **pxstophy**: a seq file converter to phylip
+* **pxstophy**: a seq file converter to phylip (force to uppercase with `-u` argument)
 ```
 ./pxstonex -s alignment_file -o alignment_file.phy
 ```
-* **pxstonex**: a seq file converter to nexus
+* **pxstonex**: a seq file converter to nexus (force to uppercase with `-u` argument)
 ```
 ./pxstonex -s alignment_file -o alignment_file.nex
 ```
