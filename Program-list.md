@@ -117,7 +117,7 @@ Program is designed to recode nucleotide files to RY-coding.
 ```
 ./pxrecode -s nucleotide_alignment -o recoded_file.fa
 ```
-* **pxvcftofa**: convert vcf file to fasta alignment
+* **pxvcftofa**: convert vcf file to fasta alignment (force to uppercase with `-u` argument)
 ```
 ./pxvcftofa -s vcf_file -o alignment_file.fa
 ```
