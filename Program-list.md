@@ -95,21 +95,21 @@ This is a program that does some ancestral state reconstruction and stochastic m
 ```
 pxstrec -d test.data-t tree_file -c config -o test.tre.anc
 ```
-* **pxstofa**: a seq file converter to fasta (force to uppercase with `-u` argument)
+* **pxs2fa**: a seq file converter to fasta (force to uppercase with `-u` argument)
 ```
-./pxstofa -s alignment_file -o alignment_file.fa
+./pxs2fa -s alignment_file -o alignment_file.fa
 ```
-* **pxstophy**: a seq file converter to phylip (force to uppercase with `-u` argument)
+* **pxs2phy**: a seq file converter to phylip (force to uppercase with `-u` argument)
 ```
-./pxstonex -s alignment_file -o alignment_file.phy
+./pxs2nex -s alignment_file -o alignment_file.phy
 ```
-* **pxstonex**: a seq file converter to nexus (force to uppercase with `-u` argument)
+* **pxs2nex**: a seq file converter to nexus (force to uppercase with `-u` argument)
 ```
-./pxstonex -s alignment_file -o alignment_file.nex
+./pxs2nex -s alignment_file -o alignment_file.nex
 ```
-* **pxttonew**: a tree file converter to newick
+* **pxt2new**: a tree file converter to newick
 ```
-./pxttonew -t tree_file -o newick_tree.tre
+./pxt2new -t tree_file -o newick_tree.tre
 ```
 * **pxrecode**: a sequence alignment recoder. Currently only to RY-coding, but more coming.
 
@@ -117,9 +117,9 @@ Program is designed to recode nucleotide files to RY-coding.
 ```
 ./pxrecode -s nucleotide_alignment -o recoded_file.fa
 ```
-* **pxvcftofa**: convert vcf file to fasta alignment (force to uppercase with `-u` argument)
+* **pxvcf2fa**: convert vcf file to fasta alignment (force to uppercase with `-u` argument)
 ```
-./pxvcftofa -s vcf_file -o alignment_file.fa
+./pxvcf2fa -s vcf_file -o alignment_file.fa
 ```
 * **pxrr**: rerooting and unrooting trees
 
@@ -147,11 +147,11 @@ This is a sequence alignment cleaning program, designed to help you rapidly remo
 ```
 ./pxclsq -s alignment -p 0.0 -o cleaned_alignment
 ```
-* **pxaatocdn**: converts AA alignment and unaligned nucleotide to codon alignment
+* **pxaa2cdn**: converts AA alignment and unaligned nucleotide to codon alignment
 
 This is a program that lets you give an amino acid alignment and an unaligned nucleotide sequence. The nucleotide sequence will then be turned into a codon alignment based on the amino acid alignment. The sequences in the amino acid alignment do not need to be in the same order as the nucleotide file.
 ```
-./pxaatocdn -a amino_acid_alignment -n nucleotide_alignment -o codon_alignment.fa
+./pxaa2cdn -a amino_acid_alignment -n nucleotide_alignment -o codon_alignment.fa
 ```
 * **pxupgma**: builds a basic upgma tree
 
@@ -196,7 +196,7 @@ The command would be as follows
 ```
 # Programs in development
 * **pxnprs**: calculate a time calibrated tree with NPRS
-* **pxtrseq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
+* **pxtrsq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 * **pxgbdb**: a basic genbank database creator
 
 # Programs in planning
