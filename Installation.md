@@ -1,7 +1,7 @@
 Installation instructions should be relatively straightforward. You will need autotools installed (if you are running a mac, that means the developer tools, if you are linux it means you need to have them from the package manager). 
 
 ## Mac OS X notes
-Mac has become increasingly difficult to support at the command line with changes every version on location and standards for compilation tools. For 10.9, we have found that it is good to install gcc from [here] (http://hpc.sourceforge.net/) and [homebrew] (http://brew.sh/). With homebrew, you will probably need to install autoconf and cmake. Since Mac now defaults to clang, and clang does not support OpenMP (used by phyx), it may be necessary to explicitly set the compiler to gcc (see below).
+Mac has become increasingly difficult to support at the command line with changes every version on location and standards for compilation tools. For 10.9, we have found that it is good to install gcc from [here] (http://hpc.sourceforge.net/) or [homebrew] (http://brew.sh/). With homebrew, you will probably need to install autoconf and cmake. Since Mac now defaults to clang, and clang does not support OpenMP (used by phyx), it may be necessary to explicitly set the compiler to gcc (see below).
 
 # Dependencies
 ## NLopt
