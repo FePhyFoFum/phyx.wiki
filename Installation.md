@@ -11,7 +11,7 @@ Some of the programs in phyx use [NLopt] (http://ab-initio.mit.edu/wiki/index.ph
 Many of the likelihood calculations and linear algebra uses the [Armadillo] (http://arma.sourceforge.net/) library. Before installation, if possible, you should install [LAPACK] (http://www.netlib.org/lapack/) and [ATLAS] (http://sourceforge.net/projects/math-atlas/) as Armadillo will take advantage of those. These are available in all linux repositories (use the dev versions if they are there). Armadillo will still run without these, but they may make it faster. To install Armadillo you can run ` ./configure` and then `make` and `sudo make install`. These are the options that were used in the development of the programs. 
 
 # Compilation and installation
-In order to compile this, you will need to make the configure script. To do this, you run `autoconf`. Then you run `./configure`. This should go through and make sure that it can find nlopt_cxx (from the dependencies above) and armadillo (from the dependencies above). By default the ```g++``` compiler is used; to override this behaviour (say, to use icc instead), supply an argument to `configure`, e.g.:
+In order to compile this, you will need to make the configure script. To do this, you run `autoconfreconf -fi`. Then you run `./configure`. This should go through and make sure that it can find nlopt_cxx (from the dependencies above) and armadillo (from the dependencies above). By default the ```g++``` compiler is used; to override this behaviour (say, to use icc instead), supply an argument to `configure`, e.g.:
 ```bash
 ./configure CXX=icc
 ```
