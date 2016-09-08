@@ -14,43 +14,43 @@ phyx requires a few dependencies. Since installation of these dependencies diffe
         sudo apt-get install libatlas-cpp-0.6-dev
 
 2. Clone the phyx repo (if you haven't already):
-```
-git clone git@github.com:FePhyFoFum/phyx.git
-```
+
+        git clone git@github.com:FePhyFoFum/phyx.git
+
 3. Install nlopt dependency (default is C, we need C++; not available from apt-get):
-```
-cd phyx/deps
-tar -xvzf nlopt-2.4.2.tar.gz
-cd nlopt-2.4.2
-./configure --with-cxx --without-octave --without-matlab
-make
-sudo make install
-```
+
+        cd phyx/deps
+        tar -xvzf nlopt-2.4.2.tar.gz
+        cd nlopt-2.4.2
+        ./configure --with-cxx --without-octave --without-matlab
+        make
+        sudo make install
+
 4. Install armadillo dependency
 Note: it is possible to get from apt-get, but need version >= 5.2
 # sudo apt-get install libarmadillo6
 # sudo apt-get install libarmadillo-dev
 # on debian it was necessary to use backports: sudo apt-get -t jessie-backports install libarmadillo-dev
 # if that is not possible, compile the provided code:
-```
-cd phyx/deps
-tar -xvzf armadillo-7.400.2.tgz
-cd armadillo-7.400.2
-./configure
-make
-sudo make install
-```
+
+        cd phyx/deps
+        tar -xvzf armadillo-7.400.2.tgz
+        cd armadillo-7.400.2
+        ./configure
+        make
+        sudo make install
+
 5. Finally, install phyx:
-```
-cd phyx/src
-autoreconf -fi
-./configure
-make
-```
+
+        cd phyx/src
+        autoreconf -fi
+        ./configure
+        make
+
 If you want to install it so it is available anywhere in your system, do:
-```
-sudo make install
-```
+
+        sudo make install
+
 
 
 ## Mac OS X notes
