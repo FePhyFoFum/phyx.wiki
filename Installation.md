@@ -1,4 +1,57 @@
-Installation instructions should be relatively straightforward. You will need autotools installed (if you are running a mac, that means the developer tools, if you are linux it means you need to have them from the package manager). 
+phyx requires a few dependencies. Since installation of these dependencies differs on Linux vs. mac, we've separated the instructions below.
+
+## Linux install
+
+Install general dependencies:
+```
+sudo apt-get install git
+sudo apt-get install autotools-dev
+sudo apt-get install autoconf
+sudo apt-get install automake
+sudo apt-get install cmake
+sudo apt-get install libtool
+sudo apt-get install liblapack-dev
+sudo apt-get install libatlas-cpp-0.6-dev
+```
+Clone the phyx repo (if you haven't already):
+```
+git clone git@github.com:FePhyFoFum/phyx.git
+```
+Install nlopt dependency (default is C, we need C++; not available from apt-get):
+```
+cd phyx/deps
+tar -xvzf nlopt-2.4.2.tar.gz
+cd nlopt-2.4.2
+./configure --with-cxx --without-octave --without-matlab
+make
+sudo make install
+```
+Install armadillo dependency
+Note: it is possible to get from apt-get, but need version >= 5.2
+# sudo apt-get install libarmadillo6
+# sudo apt-get install libarmadillo-dev
+# on debian it was necessary to use backports: sudo apt-get -t jessie-backports install libarmadillo-dev
+# if that is not possible, compile the provided code:
+```
+cd phyx/deps
+tar -xvzf armadillo-7.400.2.tgz
+cd armadillo-7.400.2
+./configure
+make
+sudo make install
+```
+Finally, install phyx:
+```
+cd phyx/src
+autoreconf -fi
+./configure
+make
+```
+If you want to install it so it is available anywhere in your system, do:
+```
+sudo make install
+```
+
 
 ## Mac OS X notes
 Mac has become increasingly difficult to support at the command line with changes every version on location and standards for compilation tools. For 10.9, we have found that it is good to install gcc from [here] (http://hpc.sourceforge.net/) or [homebrew] (http://brew.sh/). With homebrew, you will probably need to install autoconf and cmake. Since Mac now defaults to clang, and clang does not support OpenMP (used by phyx), it may be necessary to explicitly set the compiler to gcc (see below).
