@@ -3,6 +3,7 @@ phyx requires a few dependencies. Since installation of these dependencies diffe
 ## Linux install
 
 1. Install general dependencies:
+
         sudo apt-get install git
         sudo apt-get install autotools-dev
         sudo apt-get install autoconf
@@ -12,8 +13,10 @@ phyx requires a few dependencies. Since installation of these dependencies diffe
         sudo apt-get install liblapack-dev
         sudo apt-get install libatlas-cpp-0.6-dev
 2. Clone the phyx repo (if you haven't already):
+
         git clone git@github.com:FePhyFoFum/phyx.git
 3. Install nlopt dependency (default is C, we need C++; not available from apt-get):
+
         cd phyx/deps
         tar -xvzf nlopt-2.4.2.tar.gz
         cd nlopt-2.4.2
@@ -26,6 +29,7 @@ Note: it is possible to get from apt-get, but need version >= 5.2
 `sudo apt-get install libarmadillo-dev`
 On debian it was necessary to use backports: sudo apt-get -t jessie-backports install libarmadillo-dev
 If that is not possible, compile the provided code:
+
         cd phyx/deps
         tar -xvzf armadillo-7.400.2.tgz
         cd armadillo-7.400.2
@@ -33,11 +37,13 @@ If that is not possible, compile the provided code:
         make
         sudo make install
 5. Finally, install phyx:
+
         cd phyx/src
         autoreconf -fi
         ./configure
         make
 If you want to install it so it is available anywhere in your system, do:
+
         sudo make install
 
 
