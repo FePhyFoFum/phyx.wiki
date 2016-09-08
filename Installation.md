@@ -46,7 +46,6 @@ If that is not possible, compile the provided code:
         autoreconf -fi
         ./configure
         make
-
 If you want to install it so it is available anywhere in your system, do:
 
         sudo make install
