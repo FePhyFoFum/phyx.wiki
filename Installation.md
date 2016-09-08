@@ -51,7 +51,7 @@ If you want to install it so it is available anywhere in your system, do:
 ## Mac install
 Mac has become increasingly difficult to support at the command line with changes every version on location and standards for compilation tools. in particular, Mac now defaults to clang, and clang does not support OpenMP and doesn't link to gfortran (both used by phyx).  For 10.9, we have found that it is good to install gcc from [here] (http://hpc.sourceforge.net/) or [homebrew] (http://brew.sh/). The instructions below assume homebrew, which is convenient for dealing with dependencies. (Otherwise, the dependencies can be install manually using the Linux instructions above).
 
-1. Install the homebrew package manager (http://brew.sh/)
+1. Install the homebrew package manager:
 
         /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 Get access to science packages with:
