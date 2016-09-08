@@ -2,7 +2,7 @@ phyx requires a few dependencies. Since installation of these dependencies diffe
 
 ## Linux install
 
-Install general dependencies:
+1. Install general dependencies:
 ```
 sudo apt-get install git
 sudo apt-get install autotools-dev
@@ -13,11 +13,11 @@ sudo apt-get install libtool
 sudo apt-get install liblapack-dev
 sudo apt-get install libatlas-cpp-0.6-dev
 ```
-Clone the phyx repo (if you haven't already):
+2. Clone the phyx repo (if you haven't already):
 ```
 git clone git@github.com:FePhyFoFum/phyx.git
 ```
-Install nlopt dependency (default is C, we need C++; not available from apt-get):
+3. Install nlopt dependency (default is C, we need C++; not available from apt-get):
 ```
 cd phyx/deps
 tar -xvzf nlopt-2.4.2.tar.gz
@@ -26,7 +26,7 @@ cd nlopt-2.4.2
 make
 sudo make install
 ```
-Install armadillo dependency
+4. Install armadillo dependency
 Note: it is possible to get from apt-get, but need version >= 5.2
 # sudo apt-get install libarmadillo6
 # sudo apt-get install libarmadillo-dev
@@ -40,7 +40,7 @@ cd armadillo-7.400.2
 make
 sudo make install
 ```
-Finally, install phyx:
+5. Finally, install phyx:
 ```
 cd phyx/src
 autoreconf -fi
