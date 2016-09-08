@@ -24,7 +24,7 @@ phyx requires a few dependencies. Since installation of these dependencies diffe
         make
         sudo make install
 4. Install armadillo dependency
-Note: it is possible to get from apt-get, but need version >= 5.2
+*Note*: it is possible to get from apt-get, but need version >= 5.2
 
         sudo apt-get install libarmadillo-dev
 On debian it was necessary to use backports: `sudo apt-get -t jessie-backports install libarmadillo-dev`
