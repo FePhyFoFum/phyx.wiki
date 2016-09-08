@@ -47,36 +47,34 @@ If you want to install it so it is available anywhere in your system, do:
 
         sudo make install
 
+## Mac install
+Mac has become increasingly difficult to support at the command line with changes every version on location and standards for compilation tools. in particular, Mac now defaults to clang, and clang does not support OpenMP and doesn't link to gfortran (both used by phyx).  For 10.9, we have found that it is good to install gcc from [here] (http://hpc.sourceforge.net/) or [homebrew] (http://brew.sh/). The instructions below assume homebrew, which is convenient for dealing with dependencies. (Otherwise, the dependencies can be install manually using the Linux instructions above).
 
+1. Install the homebrew package manager (http://brew.sh/)
 
-## Mac OS X notes
-Mac has become increasingly difficult to support at the command line with changes every version on location and standards for compilation tools. For 10.9, we have found that it is good to install gcc from [here] (http://hpc.sourceforge.net/) or [homebrew] (http://brew.sh/). With homebrew, you will probably need to install autoconf and cmake. Since Mac now defaults to clang, and clang does not support OpenMP (used by phyx), it may be necessary to explicitly set the compiler to gcc (see below).
+        /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+Get access to science packages with:
 
-# Dependencies
-## NLopt
-Some of the programs in phyx use [NLopt] (http://ab-initio.mit.edu/wiki/index.php/NLopt). The code for this is included in the deps directory. To install this you can run ` ./configure --with-cxx --without-octave --without-matlab` and then `make` and `sudo make install`. These are the options that were used in the development of the programs. 
+        brew tap homebrew/science
+2. Install gcc (can take a while, but enables use of openmp and fortran):
 
-## Armadillo
-Many of the likelihood calculations and linear algebra uses the [Armadillo] (http://arma.sourceforge.net/) library. Before installation, if possible, you should install [LAPACK] (http://www.netlib.org/lapack/) and [ATLAS] (http://sourceforge.net/projects/math-atlas/) as Armadillo will take advantage of those. These are available in all linux repositories (use the dev versions if they are there). Armadillo will still run without these, but they may make it faster. To install Armadillo you can run ` ./configure` and then `make` and `sudo make install`. These are the options that were used in the development of the programs. 
+        brew install --without-multilib gcc
+3. Install dependencies from homebrew:
 
-# Compilation and installation
-In order to compile this, you will need to make the configure script. To do this, you run `autoconfreconf -fi`. Then you run `./configure`. This should go through and make sure that it can find nlopt_cxx (from the dependencies above) and armadillo (from the dependencies above). By default the ```g++``` compiler is used; to override this behaviour (say, to use icc instead), supply an argument to `configure`, e.g.:
-```bash
-./configure CXX=icc
-```
-Or, for Mac (because it links gcc to clang):
-```bash
-./configure CXX=/usr/local/bin/g++-6
-```
-The default install location is `/usr/local/bin`. If you wish to use a different location, specify the (existing) directory (using an absolute rather than relative path) with the `prefix` argument to `configure`, e.g.:
-```bash
-./configure prefix=/some/directory/where/you/want/to/install/things
-```
-Note that the shortcut `$HOME` can be used to simplify things if the install location is in your home directory:
-```bash
-./configure prefix=$HOME/phylogenetics
-```
+        brew install git
+        brew install --use-gcc automake
+        brew install --use-gcc autoconf
+        brew install --use-gcc libtool
+        brew install --use-gcc cmake
+        brew install --use-gcc --c++11 nlopt
+        brew install --use-gcc --c++11 armadillo
+4. On to phyx. first, clone the repository (if you haven't already):
 
-Assuming that goes well (if it doesn't, you will get an error), you will have made a file called `Makefile`. 
+        git clone git@github.com:FePhyFoFum/phyx.git
+        cd phyx/src
+        autoreconf -fi
+        ./configure CXX=/usr/local/bin/g++-6
+        make
+If you want to install it so it is available anywhere in your system, do:
 
-In order to make all the programs you simply run `make`. To have them installed on your system you can then run `sudo make install`. 
+        sudo make install
