@@ -198,6 +198,8 @@ The command would be as follows
 * **pxnprs**: calculate a time calibrated tree with NPRS
 * **pxtrsq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 * **pxgbdb**: a basic genbank database creator
+* **pxcomp**: a composition homogeneity test (JWB)
+* **pxrename**: rename taxa in alignment or trees (JWB)
 
 # Programs in planning
 * **pxcoal**: gene trees in species trees; simulation and probabilities. (JWB)
