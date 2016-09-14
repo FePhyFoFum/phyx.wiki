@@ -171,6 +171,12 @@ This program is designed to delete sequences from a file, through the input of a
 ```
 ./pxrms -s alignment -r file_with_list_to_remove -o pruned_alignment.fa
 ```
+* **pxrlt**: Taxon relabelling for trees
+
+Takes two ordered lists of taxon labels, `-c` (current) and `-n` (new), with one label per line. Substitutes the former for the latter in trees passed in by `-t`.
+```
+./pxrlt -t tree_file -c current_names -n newnames -o relabelled_tree.tre
+```
 * **pxnj**: Basic neighbor joining program
 
 This is a basic neighbor joining program that will produce trees with the cannonical branch lengths, # of substitutions instead of substitutions per base pair. It allows for parallel processing and is designed to be extremely rapid to give a rough idea of what the final tree will come out to be before doing an ML or Bayesian analysis.
