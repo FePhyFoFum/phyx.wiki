@@ -173,7 +173,7 @@ This program is designed to delete sequences from a file, through the input of a
 ```
 * **pxrlt**: Taxon relabelling for trees
 
-Takes two ordered lists of taxon labels, `-c` (current) and `-n` (new), with one label per line. Substitutes the former for the latter in trees passed in by `-t`.
+Takes two ordered lists of taxon labels, `-c` (current) and `-n` (new), with one label per line. Substitutes the former for the latter in trees passed in by `-t`. This is convenient for switching between lab codes for analysis and taxon names for figure preparation.
 ```
 ./pxrlt -t tree_file -c current_names -n newnames -o relabelled_tree.tre
 ```
