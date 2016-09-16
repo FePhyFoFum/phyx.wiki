@@ -41,7 +41,7 @@ If that is not possible, compile the provided code:
 5. Finally, install phyx:
 
         cd phyx/src
-        autoreconf -fi
+        autoconf
         ./configure
         make
 If you want to install it so it is available anywhere in your system, do:
@@ -76,7 +76,7 @@ Get access to science packages with:
 
         git clone git@github.com:FePhyFoFum/phyx.git
         cd phyx/src
-        autoreconf -fi
+        autoconf 
         ./configure CXX=/usr/local/bin/g++-6
         make
 If you want to install it so it is available anywhere in your system, do:
@@ -110,6 +110,7 @@ If you want to install it so it is available anywhere in your system, do:
 
 5. Compile phyx. Now you can go to the src directory of phyx and type:
 
+        autoconf
         ./configure
         make
 
