@@ -1,5 +1,5 @@
 # Current programs
-Here is a list of the current programs in phyx. These will be made when you run make or you can make an individual one if you run make <name>.
+Here is a list of the current programs in phyx. By default, all programs are compiled with `make`. An individual program can be compiled with the command `make <name>`.
  
 For the programs if you need help running them then start the program and type `-h` and it will print out a menu with the options and what the options are for. Program version information can be obtained by using the `-V` flag (note uppercase; lowercase `-v` is typically reserved for more verbose output).
 
