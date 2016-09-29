@@ -127,6 +127,13 @@ By default this program re-roots the trees based off of given outgroup(s) (alter
 ```
 ./pxrr -t tree_file -g outgroup1,outgroup2 -o rerooted_tree
 ```
+* **pxtscale**: Tree rescaling.
+ 
+Tree rescaling by providing either scaling factor (`s`) or root height (`r`) (not both); the latter requires an
+ultrametric tree.
+```
+./pxtscale -t tree_file -s 10.0 -o rescaled_tree
+```
 * **pxrmt**: pruning trees (like rm but for trees)
  
 This program is designed to take in a tree and prune tips from the tree that are not wanted, tips can be given either as a comma separated list or can be given in a file.
@@ -211,7 +218,6 @@ The command would be as follows
 * **pxtrsq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 * **pxgbdb**: a basic genbank database creator
 * **pxcomp**: a composition homogeneity test (JWB)
-* **pxscale**: tree rescaling (JWB)
 
 # Programs in planning
 * **pxcoal**: gene trees in species trees; simulation and probabilities. (JWB)
