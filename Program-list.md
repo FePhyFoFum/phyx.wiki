@@ -220,6 +220,7 @@ The command would be as follows
 * **pxtrsq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
 * **pxgbdb**: a basic genbank database creator
 * **pxcomp**: a composition homogeneity test (JWB)
+* **pxcomp**: tree distance calculator (JWB)
 
 # Programs in planning
 * **pxcoal**: gene trees in species trees; simulation and probabilities. (JWB)
