@@ -6,7 +6,6 @@ phyx requires a few dependencies. Since installation of these dependencies diffe
 
         sudo apt-get install git
         sudo apt-get install autotools-dev
-        sudo apt-get install autoconf
         sudo apt-get install automake
         sudo apt-get install cmake
         sudo apt-get install libtool
@@ -49,7 +48,7 @@ If you want to install it so it is available anywhere in your system, do:
         sudo make install
 
 ## Mac install
-Mac has become increasingly difficult to support at the command line with changes every version on location and standards for compilation tools. in particular, Mac now defaults to clang, and clang does not support OpenMP and doesn't link to gfortran (both used by phyx).  For 10.9, we have found that it is good to install gcc from [here] (http://hpc.sourceforge.net/) or [homebrew] (http://brew.sh/). Instructions for both are below.
+Mac has become increasingly difficult to support at the command line with changes every version on location and standards for compilation tools. in particular, Mac now defaults to clang, and clang does not support OpenMP.  For 10.9, you can use the default clang, a fresh gcc from [here] (http://hpc.sourceforge.net/) or [homebrew] (http://brew.sh/). Instructions for these are below.
 
 ### Install with Homebrew
 The instructions below assume homebrew, which is convenient for dealing with dependencies.
@@ -88,29 +87,20 @@ If you want to install it so it is available anywhere in your system, do:
         
         sudo tar -xvf gcc-6.2-bin.tar -C /
 
-2. Install autoconf from http://ftp.gnu.org/gnu/autoconf/. Get autoconf-latest.tar.gz, then:
 
-        tar -xzf autoconf-latest.tar.gz
-        cd autoconf-2.69
-        ./configure --prefix=/usr/local/autoconf-2.69
-        make
-        sudo make install
-        ln -s autoconf-2.69 /usr/local/autoconf
-
-3. Install cmake and install Armadillo. Get cmake from https://cmake.org/download/. I got https://cmake.org/files/v3.6/cmake-3.6.2-Darwin-x86_64.tar.gz. Get armadillo from the `deps` directory or http://arma.sourceforge.net/download.html, get the stable one. Untar it. Double click the Cmake.app. Click "Browse source..." and choose the armadillo folder that was created after untaring. Click "Browse build..." and choose the same folder as browse source. Click "Configure" and then click "Generate". Go to the terminal and browse to that armadillo folder and type:
+2. Install cmake and install Armadillo. Get cmake from https://cmake.org/download/. I got https://cmake.org/files/v3.6/cmake-3.6.2-Darwin-x86_64.tar.gz. Get armadillo from the `deps` directory or http://arma.sourceforge.net/download.html, get the stable one. Untar it. Double click the Cmake.app. Click "Browse source..." and choose the armadillo folder that was created after untaring. Click "Browse build..." and choose the same folder as browse source. Click "Configure" and then click "Generate". Go to the terminal and browse to that armadillo folder and type:
 
         make
         sudo make install
 
-4. Install nlopt. Get armadillo from the `deps` directory or go to http://ab-initio.mit.edu/wiki/index.php/NLopt#Download_and_installation and download the latest (probably nlopt-2.4.2.tar.gz). Untar and browse in the terminal to that directory:
+3. Install nlopt. Get armadillo from the `deps` directory or go to http://ab-initio.mit.edu/wiki/index.php/NLopt#Download_and_installation and download the latest (probably nlopt-2.4.2.tar.gz). Untar and browse in the terminal to that directory:
 
         ./configure --with-cxx --without-octave --without-matlab
         make
         sudo make install
 
-5. Compile phyx. Now you can go to the src directory of phyx and type:
+4. Compile phyx. Now you can go to the src directory of phyx and type:
 
-        autoconf
         ./configure
         make
 
