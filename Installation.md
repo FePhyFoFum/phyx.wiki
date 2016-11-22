@@ -68,6 +68,7 @@ The instructions below assume homebrew, which is convenient for dealing with dep
         git clone git@github.com:FePhyFoFum/phyx.git
 
 4. Install armadillo
+
         cd phyx/deps
         tar -xzf armadillo-7.400.2.tgz
         cd armadillo-7.400.2
