@@ -56,28 +56,31 @@ The instructions below assume homebrew, which is convenient for dealing with dep
 1. Install the homebrew package manager:
 
         /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-Get access to science packages with:
 
-        brew tap homebrew/science
-2. Install gcc (can take a while, but enables use of openmp and fortran):
-
-        brew install --without-multilib gcc
-3. Install dependencies from homebrew:
+2. Install dependencies from homebrew:
 
         brew install git
-        brew install --use-gcc automake
-        brew install --use-gcc autoconf
-        brew install --use-gcc libtool
-        brew install --use-gcc cmake
-        brew install --use-gcc --c++11 nlopt
-        brew install --use-gcc --c++11 armadillo
-4. On to phyx. first, clone the repository (if you haven't already):
+        brew install cmake
+        brew install homebrew/science/nlopt
+
+3. On to phyx. first, clone the repository (if you haven't already):
 
         git clone git@github.com:FePhyFoFum/phyx.git
-        cd phyx/src
-        autoconf 
-        ./configure CXX=/usr/local/bin/g++-6
+
+4. Install armadillo
+        cd phyx/deps
+        tar -xzf armadillo-7.400.2.tgz
+        cd armadillo-7.400.2
+        ./configure
         make
+        sudo make install
+
+5. Install phyx
+        cd ../src
+        ./configure
+        make
+        python run_tests.py
+
 If you want to install it so it is available anywhere in your system, do:
 
         sudo make install
