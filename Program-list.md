@@ -95,7 +95,7 @@ pxmrcacut -t tree -m mrca_file
 pxmrcaname -t tree -m mrca_file
 ```
 
-* **pxnni**: a nni changer
+* **pxnni**: a nni changer (being trouble shot)
 
 This is a basic nearest neighbor interchange program. Takes in a newick or nexus file with one or more trees and performs a nearest neighbor interchange.
 ```
