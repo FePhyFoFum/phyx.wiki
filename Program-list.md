@@ -189,7 +189,8 @@ pxclsq -s Alignment -p 0.4
 
 This is a program that lets you give an amino acid alignment and an unaligned nucleotide sequence. The nucleotide sequence will then be turned into a codon alignment based on the amino acid alignment. The sequences in the amino acid alignment do not need to be in the same order as the nucleotide file.
 ```
-./pxaa2cdn -a amino_acid_alignment -n nucleotide_alignment -o codon_alignment.fa
+pxaa2cdn -a AA_Alignment.fa -n Unaligned_Nucleotide.fa -o CDN_aln.fa
+
 ```
 * **pxupgma**: builds a basic upgma tree
 
