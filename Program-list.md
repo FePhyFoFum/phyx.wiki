@@ -19,13 +19,13 @@ The programs can also automatically pipe the output of one into another the inpu
 
 Fit a diversification model to an ultrametric tree. Model is controlled by the `-m` flag, either "bd" (default) or "yule". Returns model parameters (b, d, r, e), likelihood, aic, and tree statistics.
 ```
-./pxbdfit -t tree_file -m "yule"
+pxbdfit -t bd.tre -m "yule"
 ```
 * **pxbdsim**: a birth death simulator
 
 This program is a birth death simulator that allows the user to either specify the number of extant species (`-e`) or the simulation can be run for a given amount of time (`-t`). The simulator also allows for the incorporation of the taxa that have gone extinct (via the `-s` flag).
 ```
-./pxbdsim -e 100 -s -b 1 -d 0.5 -o output_tree_file
+pxbdsim -e 100 -s -b 1 -d 0.5 -o output_tree_file
 ```
 * **pxbp**: prints out bipartitions that make up the tree
 
