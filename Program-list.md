@@ -37,15 +37,27 @@ pxbp -t Tree.tre -o bp_output
 * **pxboot**: sequence alignment resampling (bootstrap or jackknife)
 
 This program is designed to either run a bootstrap or a jackknife on the data. If a bootstrap is run then there is no need to specify an amount but for a jackknife the jackknife percentage must be specified with (`-f`) 
-```
+
 Example jackknife:
+```
 pxboot -s Alignment -x 112233 -f 0.50 -o output_of_50_jackknife
+```
 Example bootstrap:
+```
 pxboot -s Alignment -p parts -o output_of_bootstrap
 ```
 * **pxconsq**: a consensus sequence constructor for an alignment
+```
+pxconsq -s Alignment
+```
 * **pxcontrates**: a brownian and ou estimator
+```
+pxcontrates -c contrates_file.txt -t contrates_tree.tre -a 1
+```
 * **pxfqfilt**: a fastq filter given a mean quality
+```
+pxfqfilt -s fqfilt_test.fastq -m 10
+```
 * **pxlog**: a MCMC log manipulator/concatenator
 
 Resamples parameter or tree MCMC samples using some burnin and thinning across an arbitrary number of log files. NOTE: resampling parameters are in terms of number of samples, _not_ number of generations. To determine the attributes of the log files, you can first use the `-i` (`--info`) flag:
@@ -60,15 +72,20 @@ and then sample accordingly:
 
 Prints summary information about trees, including whether it is rooted/binary/ultrametric, number of terminals, tree length, etc.
 ```
-./pxlstr -t tree_file
+pxlstr -t Tree.tre
 ```
 * **pxlssq**: information about seqs in a file (like ls but for a seq file)
 
 Prints summary information about a sequence alignment, including number of taxa/characters, character frequencies, etc.
 ```
-./pxlssq -s alignment
+pxlssq -s Alignment
 ```
 * **pxmrca**: information about an mrca
+
+This program will provide the information regarding the most recent common ancestor, giving number of tips in the tree and number of tips for each clade specified. The clade that will be analyzed is the smallest clade containing the tips specified.
+```
+pxmrca -t mrca_test.tre -m mrca.txt
+```
 * **pxmrcacut**: a mrca cutter
 * **pxmrcaname**: a mrca label maker
 * **pxnni**: a nni changer
@@ -149,7 +166,7 @@ This program is designed to take in a tree and prune tips from the tree that are
 
 This is a concatenation program designed to rapidly concatenate thousands of files (~5 seconds on 2500 files using one processor). An example of how to run this would be if you have a folder with a mixture of files that end in .fa, .phy, and .nexus you can run the following line.
 ```
-./pxcat -s *.phy *.fa *.nexus -o concatenated.fa -p partitions.model
+pxcat -s *.fas *.fa *.phy -p Parts -o Supermatrix
 ```
 This will create a file called concatenated.fa with the sequences concatenated in the order they would appear if you type ls on the command line. It will also create a partition file called partitions.model that can be used with RAxML.
 
@@ -157,7 +174,7 @@ This will create a file called concatenated.fa with the sequences concatenated i
 
 This is a sequence alignment cleaning program, designed to help you rapidly remove ambiguous and missing data from an alignment file. The program requires you to specify a file you want cleaned and the proportion of data in the matrix you are ok with being ambiguous. An example would be if you want no missing data, you could run it as follows.
 ```
-./pxclsq -s alignment -p 0.0 -o cleaned_alignment
+pxclsq -s Alignment -p 0.4
 ```
 * **pxaa2cdn**: converts AA alignment and unaligned nucleotide to codon alignment
 
