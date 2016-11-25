@@ -31,14 +31,17 @@ pxbdsim -e 100 -s -b 1 -d 0.5 -o output_tree_file
 
 This program takes in a tree file and prints out all the bipartitions that compose the tree.
 ```
-./pxbp -t tree_file -o bipartitions
+pxbp -t Tree.tre -o bp_output
 ```
 * **pxbpsq**: prints out bipartions from a sequence file
 * **pxboot**: sequence alignment resampling (bootstrap or jackknife)
 
 This program is designed to either run a bootstrap or a jackknife on the data. If a bootstrap is run then there is no need to specify an amount but for a jackknife the jackknife percentage must be specified with (`-f`) 
 ```
-./pxboot -s alignment -o outfile
+Example jackknife:
+pxboot -s Alignment -x 112233 -f 0.50 -o output_of_50_jackknife
+Example bootstrap:
+pxboot -s Alignment -p parts -o output_of_bootstrap
 ```
 * **pxconsq**: a consensus sequence constructor for an alignment
 * **pxcontrates**: a brownian and ou estimator
