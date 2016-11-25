@@ -87,7 +87,14 @@ This program will provide the information regarding the most recent common ances
 pxmrca -t mrca_test.tre -m mrca.txt
 ```
 * **pxmrcacut**: a mrca cutter
+```
+pxmrcacut -t tree -m mrca_file
+```
 * **pxmrcaname**: a mrca label maker
+```
+pxmrcaname -t tree -m mrca_file
+```
+
 * **pxnni**: a nni changer
 
 This is a basic nearest neighbor interchange program. Takes in a newick or nexus file with one or more trees and performs a nearest neighbor interchange.
@@ -98,69 +105,71 @@ This is a basic nearest neighbor interchange program. Takes in a newick or nexus
 
 This is a simple alignment program that performs an analysis of pairwise alignments using the Needleman Wunch algorithm for all sequences in the file. It has the options of outputting the scores (`-o`) and the alignment (`-a`). The program also allows the user to input a matrix or uses EDNA for DNA and Blossum62 for AA as defaults.
 ```
-./pxnw -s unaligned_sequences -o scores_file -a alignments -m matrix
+pxnw -s Alignment.aln
+
 ```
 
 * **pxsw**: simple smith waterman
 
 This is a simple alignment program that performs an analysis of pairwise alignments using the Smith Waterman algorithm for all sequences in the file. It has the options of outputting the scores (`-o`) and the alignment (`-a`). The program also allows the user to input a matrix or uses EDNA for DNA and Blossum62 for AA as defaults.
 ```
-./pxsw -s unaligned_sequences -o scores_file -a alignments -m matrix
+pxsw -s Alignment.fa
 ```
 * **pxrevcomp**: a reverse complementor
 ```
-./pxrevcomp -s nucleotide_alignment -o Reverse_complemented_SequenceFile 
+pxrevcomp -s Nucleotide.fa
 ```
 * **pxstrec**: a state reconstructor
 
 This is a program that does some ancestral state reconstruction and stochastic mapping of categorical characters. There are a number of options and the requirement for a control file. The control file can be as simple as `ancstates = _all_` which designates that you want ancestral states calculated for each node. The can then be output on a tree in a file given by an `-o FILE` option. If you only want to look at particular nodes, these can be designated in the control with the `mrca = MRCANAME tipid1 tipid2`. Then the MRCANAME can be given at the `ancstates = MRCANAME`. If you would like stochastic mapping with the time in the state mapped you can use the same format but instead of `ancstates` you would put `stochtime`. For stochastic number of events `stochnumber` or ``stochnumber_any`. For the stochastic mapping, you will need to designate an MRCA or MRCAs (not _all_). Multiple can be separated by commas or spaces. You can output these to a file with `-n` for number of events, `-a` for the total number of events, and `-m` for the duration. 
 ```
-pxstrec -d test.data-t tree_file -c config -o test.tre.anc
+pxstrec -d test.data.narrow -t test.tre -c config_stmap
 ```
 * **pxs2fa**: a seq file converter to fasta (force to uppercase with `-u` argument)
 ```
-./pxs2fa -s alignment_file -o alignment_file.fa
+pxs2fa -s Alignment
 ```
 * **pxs2phy**: a seq file converter to phylip (force to uppercase with `-u` argument)
 ```
-./pxs2nex -s alignment_file -o alignment_file.phy
+pxs2nex -s Alignment
 ```
 * **pxs2nex**: a seq file converter to nexus (force to uppercase with `-u` argument)
 ```
-./pxs2nex -s alignment_file -o alignment_file.nex
+pxs2nex -s Alignment
 ```
 * **pxt2new**: a tree file converter to newick
 ```
-./pxt2new -t tree_file -o newick_tree.tre
+pxt2new -t Tree.nex
 ```
 * **pxrecode**: a sequence alignment recoder. Currently only to RY-coding, but more coming.
 
 Program is designed to recode nucleotide files to RY-coding.
 ```
-./pxrecode -s nucleotide_alignment -o recoded_file.fa
+pxrecode -s Nucleotide.fa
 ```
 * **pxvcf2fa**: convert vcf file to fasta alignment (force to uppercase with `-u` argument)
 ```
-./pxvcf2fa -s vcf_file -o alignment_file.fa
+pxvcf2fa -s vcf_file
 ```
 * **pxrr**: rerooting and unrooting trees
 
 By default this program re-roots the trees based off of given outgroup(s) (alternatively, trees can be un-rooted through using the `-u` flag). If not all the outgroups are found in the tree the program will re-root the tree based on the outgroups that are available. It provides a useful tool for re-rooting thousands of trees which can then be used for analyzing gene discordance across phylogenies.
 ```
-./pxrr -t tree_file -g outgroup1,outgroup2 -o rerooted_tree
+pxrr -t rr_test.tre -g s1,s2
 ```
 * **pxtscale**: Tree rescaling.
  
 Tree rescaling by providing either scaling factor (`s`) or root height (`r`) (not both); the latter requires an
 ultrametric tree.
 ```
-./pxtscale -t tree_file -s 10.0 -o rescaled_tree
+pxtscale -t ultra.tre -s 2.0
 ```
 * **pxrmt**: pruning trees (like rm but for trees)
  
 This program is designed to take in a tree and prune tips from the tree that are not wanted, tips can be given either as a comma separated list or can be given in a file.
 ```
-./pxrmt -t tree_file -n unwantedtip1,unwantedtip2 -o pruned_tree
+pxrmt -t rmt_test.tre -n s1
+
 ```
 * **pxcat**: an alignment concatenator
 
@@ -186,37 +195,39 @@ This is a program that lets you give an amino acid alignment and an unaligned nu
 
 This is a basic upgma tree builder, definitely not for making publishable trees, it's here because there are not many out there and it's useful if you're teaching a phylogenetics class and need an example of one of the earliest ways trees were made. It also prints the distance matrix to the screen.
 ```
-./pxupgma -s alignment -o output_tree_file
+./pxupgma -s drosophila.aln
 ```
 * **pxtlate**: Translate nucleotide sequences
 
 This is a translate programs that will take nucleotide sequences and translate them to their corresponding amino acid sequences. It uses the standard translation table.
 ```
-./pxtlate -s nucleotide_alignment -o translated_alignment.fa
+pxtlate -s Sequence.fa
 ```
 * **pxrms**: pruning seqs (like rm but for seqs)
 
 This program is designed to delete sequences from a file, through the input of a file with the sequences you wish to delete that are all on a separate line.
 ```
-./pxrms -s alignment -r file_with_list_to_remove -o pruned_alignment.fa
+pxrms -s Nucleotide.fa -f List.txt
+
 ```
 * **pxrlt**: Taxon relabelling for trees
 
 Takes two ordered lists of taxon labels, `-c` (current) and `-n` (new), with one label per line. Substitutes the former for the latter in trees passed in by `-t` (or stdin). This is convenient for switching between lab codes for analysis and taxon names for figure preparation.
 ```
-./pxrlt -t tree_file -c current_names -n newnames -o relabelled_tree.tre
+pxrlt -t kingdoms.tre -c kingdoms.oldnames.txt -n kingdoms.newnames.txt
+
 ```
 * **pxrls**: Taxon relabelling for sequences
 
 Takes two ordered lists of taxon labels, `-c` (current) and `-n` (new), with one label per line. Substitutes the former for the latter in an alignment passed in by `-s` (or stdin). This is convenient for switching between lab codes for analysis and taxon names for data archiving.
 ```
-./pxrls -s alignment_file -c current_names -n newnames -o relabelled_alignment.fa
+pxrls -s SeqFile -c CurrentNames -n NewNames
 ```
 * **pxnj**: Basic neighbor joining program
 
 This is a basic neighbor joining program that will produce trees with the cannonical branch lengths, # of substitutions instead of substitutions per base pair. It allows for parallel processing and is designed to be extremely rapid to give a rough idea of what the final tree will come out to be before doing an ML or Bayesian analysis.
 ```
-./pxnj -s alignment -o output_tree_file -n num_of_procs
+pxnj -s Alignment.aln
 ```
 * **pxseqgen**: Sequence simulation program
 
