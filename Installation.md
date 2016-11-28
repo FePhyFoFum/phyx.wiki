@@ -1,5 +1,5 @@
 
-# Installation instructions (also on the wiki [here](https://github.com/FePhyFoFum/phyx/wiki/Installation)). 
+# Installation instructions 
 phyx requires a few dependencies. Since installation of these dependencies differs on [Linux](#linux-install) vs. [Mac OSX](#mac-install), we've separated the instructions below. 
 
 ## Mac install
