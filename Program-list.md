@@ -200,7 +200,7 @@ This is a basic upgma tree builder, definitely not for making publishable trees,
 ```
 * **pxtlate**: Translate nucleotide sequences into amino acids
 
-This program translates nucleotide sequences to their corresponding amino acid sequences. By default it uses the standard translation table, but this can be changed with the `t` argument.
+This program translates nucleotide sequences to their corresponding amino acid sequences. By default it uses the standard translation table, but this can be changed with the `-t` argument.
 ```
 pxtlate -s Sequence.fa
 ```
