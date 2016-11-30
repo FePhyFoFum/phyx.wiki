@@ -198,9 +198,9 @@ This is a basic upgma tree builder, definitely not for making publishable trees,
 ```
 ./pxupgma -s drosophila.aln
 ```
-* **pxtlate**: Translate nucleotide sequences
+* **pxtlate**: Translate nucleotide sequences into amino acids
 
-This is a translate programs that will take nucleotide sequences and translate them to their corresponding amino acid sequences. It uses the standard translation table.
+This program translates nucleotide sequences to their corresponding amino acid sequences. By default it uses the standard translation table, but this can be changed with the `t` argument.
 ```
 pxtlate -s Sequence.fa
 ```
