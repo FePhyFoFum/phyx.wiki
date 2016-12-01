@@ -181,9 +181,9 @@ This will create a file called concatenated.fa with the sequences concatenated i
 
 * **pxclsq**: cleanseqs (clean sites based on missing or amb data)
 
-This is a sequence alignment cleaning program, designed to help you rapidly remove ambiguous and missing data from an alignment file. The program requires you to specify a file you want cleaned and the proportion of data in the matrix you are ok with being ambiguous. An example would be if you want no missing data, you could run it as follows.
+This is a sequence alignment cleaning program, designed to help you rapidly remove ambiguous and missing data from an alignment file. The program requires you to specify a file you want cleaned and the proportion of data in individual columns that must be non-ambiguous. An example would be if you want no missing data, you could run it as follows.
 ```
-pxclsq -s Alignment -p 0.4
+pxclsq -s Alignment -p 0.6
 ```
 * **pxaa2cdn**: converts AA alignment and unaligned nucleotide to codon alignment
 
