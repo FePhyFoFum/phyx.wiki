@@ -256,3 +256,4 @@ The command would be as follows
 
 # Programs in planning
 * **pxcoal**: gene trees in species trees; simulation and probabilities. (JWB)
+* **pxau**: calculate the "approximately unbiased" test tree probabilities (Shimodaira, 2002). (JWB)
