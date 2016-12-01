@@ -9,11 +9,11 @@ A few notes on default behaviour. First, as with standard Unix programs, output 
 
 If you would like to process a large number of files at once a simple command line for loop will let you do that. An example would be if you have a few thousand fasta files that you would like to remove all ambiguous data from, you can run a line of code such as this:
 ```
-for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 0.0; done
+for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 1.0; done
 ```
-The programs can also automatically pipe the output of one into another the input of another. An example of this could be to take the aligned amino acid sequences and guide that to align nucleotide sequences, then clean the file, then create a quick neighbor joining tree using 3 processors.
+The programs can also automatically pipe the output of one into another the input of another. An example of this could be to take the aligned amino acid sequences and guide that to align nucleotide sequences, then clean the file, then create a quick neighbor-joining tree:
 ```
-./pxaa2cdn -a amino_acid_alignment -n nucleotide_alignment || ./pxclsq -p 0.0 || ./pxnj -n 3 -o output_tree_file
+./pxaa2cdn -a amino_acid_alignment -n nucleotide_alignment || ./pxclsq -p 1.0 || ./pxnj -o output_tree_file
 ```
 * **pxbdfit**: diversification model inference
 
@@ -179,11 +179,11 @@ pxcat -s *.fas *.fa *.phy -p Parts -o Supermatrix
 ```
 This will create a file called concatenated.fa with the sequences concatenated in the order they would appear if you type ls on the command line. It will also create a partition file called partitions.model that can be used with RAxML.
 
-* **pxclsq**: cleanseqs (clean sites based on missing or amb data)
+* **pxclsq**: cleanseqs (clean sites based on missing or ambiguous data)
 
-This is a sequence alignment cleaning program, designed to help you rapidly remove ambiguous and missing data from an alignment file. The program requires you to specify a file you want cleaned and the proportion of data in individual columns that must be non-ambiguous. An example would be if you want no missing data, you could run it as follows.
+This is a sequence alignment cleaning program, designed to help you rapidly remove sites containing ambiguous and missing data from an alignment file. The program requires you to specify a file you want cleaned and the proportion of data in individual columns that must be non-ambiguous. An example would be if you want no missing data, you could run it as follows.
 ```
-pxclsq -s Alignment -p 0.6
+pxclsq -s Alignment -p 1.0
 ```
 * **pxaa2cdn**: converts AA alignment and unaligned nucleotide to codon alignment
 
