@@ -131,7 +131,7 @@ pxs2fa -s Alignment
 ```
 * **pxs2phy**: a seq file converter to phylip (force to uppercase with `-u` argument)
 ```
-pxs2nex -s Alignment
+pxs2phy -s Alignment
 ```
 * **pxs2nex**: a seq file converter to nexus (force to uppercase with `-u` argument)
 ```
