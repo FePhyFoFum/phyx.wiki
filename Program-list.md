@@ -153,7 +153,7 @@ pxvcf2fa -s vcf_file
 ```
 * **pxrr**: rerooting and unrooting trees
 
-By default this program re-roots the trees based off of given outgroup(s) (alternatively, trees can be un-rooted through using the `-u` flag). If not all the outgroups are found in the tree the program will re-root the tree based on the outgroups that are available. It provides a useful tool for re-rooting thousands of trees which can then be used for analyzing gene discordance across phylogenies.
+By default this program re-roots the trees based off of given outgroup(s) (alternatively, trees can be un-rooted through using the `-u` flag). If not all the outgroups are found in the tree the program will print an error. However, the program can re-root the tree based on the outgroups that _are_ available by using the silent option (`-s`). Alternatively, if the outgroups are ranked in preference but not all necessarily present in a given tree the program can root on the first outgroup present by using the `-r` option. It provides a useful tool for re-rooting thousands of trees which can then be used for analyzing gene discordance across phylogenies.
 ```
 pxrr -t rr_test.tre -g s1,s2
 ```
