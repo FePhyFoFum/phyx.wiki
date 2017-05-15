@@ -1,7 +1,7 @@
 # Current programs
 Here is a list of the current programs in phyx. If you have suggestions for new programs, please let us know by submitting an [issue](https://github.com/FePhyFoFum/phyx/issues).
 
-By default, all programs are compiled with `make`. An individual program can be compiled with the command `make <name>`.
+By default, all programs are compiled with `mpxake`. An individual program can be compiled with the command `make <name>`.
  
 As with typical Unix programs, help is displayed with the `-h` flag, printing out a menu with the options and their types. Program version information can be obtained by using the `-V` flag (note uppercase; lowercase `-v` is typically reserved for more verbose output).
 
@@ -153,7 +153,7 @@ pxvcf2fa -s vcf_file
 ```
 * **pxrr**: rerooting and unrooting trees
 
-By default this program re-roots the trees based off of given outgroup(s) (alternatively, trees can be un-rooted through using the `-u` flag). If not all the outgroups are found in the tree the program will print an error. However, the program can re-root the tree based on the outgroups that _are_ available by using the silent option (`-s`). Alternatively, if the outgroups are ranked in preference but not all necessarily present in a given tree the program can root on the first outgroup present by using the `-r` option. It provides a useful tool for re-rooting thousands of trees which can then be used for analyzing gene discordance across phylogenies.
+This program will re-root trees based off of given outgroup(s) (`-g`) or the program can unroot a tree (`-u`). Outgroups are specified  If not all the outgroups are found in the tree the program will print an error. However, the program can re-root the tree based on the outgroups that _are_ available by using the silent option (`-s`). Alternatively, if the outgroups are ranked in preference but not all necessarily present in a given tree the program can root on the first outgroup present by using the `-r` option. It provides a useful tool for re-rooting thousands of trees which can then be used for analyzing gene discordance across phylogenies.
 ```
 pxrr -t rr_test.tre -g s1,s2
 ```
