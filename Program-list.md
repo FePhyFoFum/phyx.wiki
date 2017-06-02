@@ -1,7 +1,9 @@
 # Current programs
 Here is a list of the current programs in phyx. If you have suggestions for new programs, please let us know by submitting an [issue](https://github.com/FePhyFoFum/phyx/issues).
 
-By default, all programs are compiled with `mpxake`. An individual program can be compiled with the command `make <name>`. As with typical Unix programs, help is displayed with the `-h` flag, printing out a menu with the options and their types. Program version information can be obtained by using the `-V` flag (note uppercase; lowercase `-v` is typically reserved for more verbose output).
+By default, all programs are compiled with `mpxake`. An individual program can be compiled with the command `make <name>`.
+
+As with typical Unix programs, help is displayed with the `-h` flag, printing out a menu with the options and their types. Program version information can be obtained by using the `-V` flag (note uppercase; lowercase `-v` is typically reserved for more verbose output).
 
 A few notes on default behaviour. First, as with standard Unix programs, output files are overwritten without warning, so it is important to be aware of this. Second, most programs that produce output do so to a default format: newick for trees, and fasta for sequences. However, these can always be piped to a subsequent program to change the format (see below).
 
