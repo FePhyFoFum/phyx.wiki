@@ -94,7 +94,6 @@ pxmrcacut -t tree -m mrca_file
 ```
 pxmrcaname -t tree -m mrca_file
 ```
-
 * **pxnni**: a nni changer (being trouble shot)
 
 This is a basic nearest neighbor interchange program. Takes in a newick or nexus file with one or more trees and performs a nearest neighbor interchange.
@@ -106,9 +105,7 @@ This is a basic nearest neighbor interchange program. Takes in a newick or nexus
 This is a simple alignment program that performs an analysis of pairwise alignments using the Needleman Wunch algorithm for all sequences in the file. It has the options of outputting the scores (`-o`) and the alignment (`-a`). The program also allows the user to input a matrix or uses EDNA for DNA and Blossum62 for AA as defaults.
 ```
 pxnw -s Alignment.aln
-
 ```
-
 * **pxsw**: simple smith waterman
 
 This is a simple alignment program that performs an analysis of pairwise alignments using the Smith Waterman algorithm for all sequences in the file. It has the options of outputting the scores (`-o`) and the alignment (`-a`). The program also allows the user to input a matrix or uses EDNA for DNA and Blossum62 for AA as defaults.
@@ -169,7 +166,6 @@ pxtscale -t ultra.tre -s 2.0
 This program is designed to take in a tree and prune tips from the tree that are not wanted, tips can be given either as a comma separated list or can be given in a file.
 ```
 pxrmt -t rmt_test.tre -n s1
-
 ```
 * **pxcat**: an alignment concatenator
 
@@ -190,7 +186,6 @@ pxclsq -s Alignment -p 1.0
 This is a program that lets you give an amino acid alignment and an unaligned nucleotide sequence. The nucleotide sequence will then be turned into a codon alignment based on the amino acid alignment. The sequences in the amino acid alignment do not need to be in the same order as the nucleotide file.
 ```
 pxaa2cdn -a AA_Alignment.fa -n Unaligned_Nucleotide.fa -o CDN_aln.fa
-
 ```
 * **pxupgma**: builds a basic upgma tree
 
@@ -209,14 +204,12 @@ pxtlate -s Sequence.fa
 This program is designed to delete sequences from a file, through the input of a file with the sequences you wish to delete that are all on a separate line.
 ```
 pxrms -s Nucleotide.fa -f List.txt
-
 ```
 * **pxrlt**: Taxon relabelling for trees
 
 Takes two ordered lists of taxon labels, `-c` (current) and `-n` (new), with one label per line. Substitutes the former for the latter in trees passed in by `-t` (or stdin). This is convenient for switching between lab codes for analysis and taxon names for figure preparation.
 ```
 pxrlt -t kingdoms.tre -c kingdoms.oldnames.txt -n kingdoms.newnames.txt
-
 ```
 * **pxrls**: Taxon relabelling for sequences
 
@@ -247,6 +240,13 @@ The command would be as follows
 
 ./pxseqgen -t tree_file -o output_alignment -m .33,.33,.33,.33,.33,.33,2,.3,.3,.2,.5,.4,.2
 ```
+* **pxsstat**: multinomial alignment test statistics
+
+This program calculates multinomial alignment test statistics that can be used for assessing model adequacy. Currently limited to the test statistic of Bollback (2002) MBE, but more are coming.
+```
+pxsstat -s Sequence.fa
+```
+
 # Programs in development
 * **pxnprs**: calculate a time calibrated tree with NPRS
 * **pxtrsq**: tree-seq; remove from tree and alignment taxa not found in both (JWB)
