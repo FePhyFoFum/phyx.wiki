@@ -14,13 +14,17 @@ The instructions below assume homebrew, which is convenient for dealing with dep
 
         brew install git
         brew install cmake
-        brew install homebrew/science/nlopt
+        brew install nlopt
 
 3. On to phyx. first, clone the repository (if you haven't already):
 
         git clone https://github.com/FePhyFoFum/phyx.git
 
-4. Install the final dependency, armadillo, (included with phyx):
+4. Install the final dependency, armadillo, (included with phyx). You can do this with the included files or with homebrew:
+
+		brew install armadillo
+
+or
 
 		cd phyx/deps
 		tar -xzf armadillo-7.400.2.tgz
@@ -29,7 +33,12 @@ The instructions below assume homebrew, which is convenient for dealing with dep
 		make
 		sudo make install
 
-5. Install phyx
+5. Add the necessary bits to `.bash_profile`. At the end of `.bash_profile` add these lines (this is for home-brew):
+
+		export CPPFLAGS='-I/usr/local/include'
+		export LDFLAGS='-L/usr/local/lib'
+
+6. Install phyx
 
 		cd ../../src
 		./configure
@@ -128,4 +137,3 @@ If that is not possible, compile the provided code:
 If you want to install it so it is available anywhere in your system, do:
 
         sudo make install
-
