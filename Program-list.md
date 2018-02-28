@@ -163,7 +163,7 @@ pxtscale -t ultra.tre -s 2.0
 ```
 * **pxrmt**: pruning trees (like rm but for trees)
  
-This program is designed to take in a tree and prune tips from the tree that are not wanted, tips can be given either as a comma separated list or can be given in a file.
+This program is designed to take in a tree and prune tips from the tree that are not wanted, tips can be given either as a comma separated list or can be given in a file. Use the `-c` flag to remove the complementary taxa.
 ```
 pxrmt -t rmt_test.tre -n s1
 ```
@@ -201,7 +201,7 @@ pxtlate -s Sequence.fa
 ```
 * **pxrms**: pruning seqs (like rm but for seqs)
 
-This program is designed to delete sequences from a file, through the input of a file with the sequences you wish to delete that are all on a separate line.
+This program is designed to delete sequences from a file, through the input of a file with the sequences you wish to delete that are all on a separate line. Use the `-c` flag to remove the complementary taxa.
 ```
 pxrms -s Nucleotide.fa -f List.txt
 ```
