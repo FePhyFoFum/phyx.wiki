@@ -140,9 +140,9 @@ pxt2new -t Tree.nex
 ```
 * **pxrecode**: a sequence alignment recoder. Currently only to RY-coding, but more coming.
 
-Program is designed to recode nucleotide files to RY-coding.
+This program will recode a nucleotide alignment using any combination of the recognized recoding schemes: R (A|G), Y (C|T), S (C|G), W (A|T), M (A|C), K (G|T), B (C|G|T), D (A|G|T), H (A|C|T), V (A|C|G). Recoding schemes (e.g., `RY', `SW', `MK', etc.) are specified with the \texttt{-r} argument. If no scheme is provided, RY-coding is used by default.
 ```
-pxrecode -s Nucleotide.fa
+pxrecode -r ry -s Nucleotide.fa
 ```
 * **pxvcf2fa**: convert vcf file to fasta alignment (force to uppercase with `-u` argument)
 ```
