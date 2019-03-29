@@ -156,7 +156,7 @@ pxrr -t rr_test.tre -g s1,s2
 ```
 * **pxtscale**: Tree rescaling.
  
-Tree rescaling by providing either scaling factor (`s`) or root height (`r`) (not both); the latter requires an
+Tree rescaling by providing either scaling factor (`-s`) or root height (`-r`) (not both); the latter requires an
 ultrametric tree.
 ```
 pxtscale -t ultra.tre -s 2.0
