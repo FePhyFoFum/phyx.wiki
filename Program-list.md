@@ -80,6 +80,7 @@ Prints summary information about a sequence alignment, including number of taxa/
 ```
 pxlssq -s Alignment
 ```
+Get statistics for each taxon (rather than the alignment as a whole) by supplying the `-i` argument.
 * **pxmrca**: information about an mrca
 
 This program will provide the information regarding the most recent common ancestor, giving number of tips in the tree and number of tips for each clade specified. The clade that will be analyzed is the smallest clade containing the tips specified.
