@@ -46,6 +46,7 @@ Example bootstrap:
 ```
 pxboot -s Alignment -p parts -o output_of_bootstrap
 ```
+where 'parts' above is a RAxML-style partition file so that conserved-partition bootstrapping can be accomplished.
 * **pxconsq**: a consensus sequence constructor for an alignment
 ```
 pxconsq -s Alignment
