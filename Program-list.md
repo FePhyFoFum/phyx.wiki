@@ -171,9 +171,9 @@ pxrmt -t rmt_test.tre -n s1
 
 This is a concatenation program designed to rapidly concatenate thousands of files (~5 seconds on 2500 files using one processor). An example of how to run this would be if you have a folder with a mixture of files that end in .fa, .phy, and .nexus you can run the following line.
 ```
-pxcat -s *.fas *.fa *.phy -p Parts -o Supermatrix
+pxcat -s *.fa *.phy *.nexus -p Parts -o Supermatrix.fa
 ```
-This will create a file called concatenated.fa with the sequences concatenated in the order they would appear if you type ls on the command line. It will also create a partition file called partitions.model that can be used with RAxML.
+This will create a file called Supermatrix.fa with the sequences concatenated in the order they would appear if you type ls on the command line. It will also create a partition file called partitions.model that can be used with RAxML. To force uppercase of the resulting alignment, use the `-u`argument.
 
 * **pxclsq**: cleanseqs (clean sites based on missing or ambiguous data)
 
