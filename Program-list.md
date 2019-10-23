@@ -9,11 +9,11 @@ A few notes on default behaviour. First, as with standard Unix programs, output 
 
 If you would like to process a large number of files at once a simple command line for loop will let you do that. An example would be if you have a few thousand fasta files that you would like to remove all ambiguous data from, you can run a line of code such as this:
 ```
-for x in *.fa; do ./pxclsq -s $x -o $x-cln -p 1.0; done
+for x in *.fa; do pxclsq -s $x -o $x-cln -p 1.0; done
 ```
 The programs can also automatically pipe the output of one into another the input of another. An example of this could be to take the aligned amino acid sequences and guide that to align nucleotide sequences, then clean the file, then create a quick neighbor-joining tree:
 ```
-./pxaa2cdn -a amino_acid_alignment -n nucleotide_alignment || ./pxclsq -p 1.0 || ./pxnj -o output_tree_file
+pxaa2cdn -a amino_acid_alignment -n nucleotide_alignment || pxclsq -p 1.0 || pxnj -o output_tree_file
 ```
 * **pxbdfit**: diversification model inference
 
@@ -63,11 +63,11 @@ pxfqfilt -s fqfilt_test.fastq -m 10
 
 Resamples parameter or tree MCMC samples using some burnin and thinning across an arbitrary number of log files. NOTE: resampling parameters are in terms of number of samples, _not_ number of generations. To determine the attributes of the log files, you can first use the `-i` (`--info`) flag:
 ```
-./pxlog -t tree_files -i
+pxlog -t tree_files -i
 ```
 and then sample accordingly:
 ```
-./pxlog -t tree_files -b some_burnin -n some_thinning
+pxlog -t tree_files -b some_burnin -n some_thinning
 ```
 * **pxlstr**: information about trees in a file (like ls but for a tree file)
 
@@ -100,7 +100,7 @@ pxmrcaname -t tree -m mrca_file
 
 This is a basic nearest neighbor interchange program. Takes in a newick or nexus file with one or more trees and performs a nearest neighbor interchange.
 ```
-./pxnni -t tree_file -o output_tree_file
+pxnni -t tree_file -o output_tree_file
 ```
 * **pxnw**: simple needleman-wunsch
 
@@ -197,7 +197,7 @@ pxaa2cdn -a AA_Alignment.fa -n Unaligned_Nucleotide.fa -o CDN_aln.fa
 
 This is a basic upgma tree builder, definitely not for making publishable trees, it's here because there are not many out there and it's useful if you're teaching a phylogenetics class and need an example of one of the earliest ways trees were made. It also prints the distance matrix to the screen.
 ```
-./pxupgma -s drosophila.aln
+pxupgma -s drosophila.aln
 ```
 * **pxtlate**: Translate nucleotide sequences into amino acids
 
@@ -242,9 +242,9 @@ and the model you want to change to at node two is: (.30,.30,.20,.50,.40) where 
 
 The command would be as follows
 ```
-./pxseqgen -t tree_file -o output_alignment -m A<->C,A<->G,A<->T,C<->G,C<->T,G<->T,Node#,A<->C,A<->G,A<->T,C<->G,C<->T,G<->T
+pxseqgen -t tree_file -o output_alignment -m A<->C,A<->G,A<->T,C<->G,C<->T,G<->T,Node#,A<->C,A<->G,A<->T,C<->G,C<->T,G<->T
 
-./pxseqgen -t tree_file -o output_alignment -m .33,.33,.33,.33,.33,.33,2,.3,.3,.2,.5,.4,.2
+pxseqgen -t tree_file -o output_alignment -m .33,.33,.33,.33,.33,.33,2,.3,.3,.2,.5,.4,.2
 ```
 * **pxsstat**: multinomial alignment test statistics
 
