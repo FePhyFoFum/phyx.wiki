@@ -252,6 +252,12 @@ This program calculates multinomial alignment test statistics that can be used f
 ```
 pxsstat -s Sequence.fa
 ```
+* **pxtgen**: exhaustive tree topology generator
+
+This program generates all possible (unrooted or rooted) topologies for `-n` taxa. Limited to <= 10 taxa.
+```
+pxtgen -n 8
+```
 
 # Programs in development
 * **pxnprs**: calculate a time calibrated tree with NPRS
