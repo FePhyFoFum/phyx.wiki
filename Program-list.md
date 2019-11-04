@@ -175,10 +175,19 @@ pxrmt -t rmt_test.tre -n s1
 ```
 * **pxcat**: an alignment concatenator
 
-This is a concatenation program designed to rapidly concatenate thousands of files (~5 seconds on 2500 files using one processor). An example of how to run this would be if you have a folder with a mixture of files that end in .fa, .phy, and .nexus you can run the following line.
+This program is designed to concatenate sequence files and produce a partition file in RAxML/IQtree format. The sequences can be in any format (fasta, phylip, nexus). You can list all the sequences or use a wild card ex ```*.fasta``` which would then concatenate everything that ends in fasta. At times the list of files may be too long and reach the shell limit, in which case you can create a file with all the sequences you could like to be concatenated. An example of this would be if you have a large number of files that end in .fa and you reach a limit from concatenating using *.fa, then you can do ```for x in *.fa;do echo $x >> file.txt;done```. 
+
 ```
-pxcat -s *.fa *.phy *.nexus -p Parts -o Supermatrix.fa
+-s list of sequences, space delimited. Alternatively, a wildcard such as *.fa
+-p The name of the parts file to be output
+-f a file of all the sequences you'd like concatenated
+-u export all characters to uppercase
+-o output file (alternatively will output to screen)
 ```
+
+Concatenating from shell example: ```pxcat -s *.fa *.phy *.nexus -p Parts.model -o Supermatrix.fa```
+Concatenating using a file: ```pxcat -f file.txt -p Parts.model -o Supermatrix.fa```
+
 This will create a file called Supermatrix.fa with the sequences concatenated in the order they would appear if you type ls on the command line. It will also create a partition file called partitions.model that can be used with RAxML. To force uppercase of the resulting alignment, use the `-u`argument.
 
 * **pxclsq**: cleanseqs (clean sites based on missing or ambiguous data)
