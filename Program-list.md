@@ -188,14 +188,19 @@ This program is designed to concatenate sequence files and produce a partition f
 Concatenating from shell example: ```pxcat -s *.fa *.phy *.nexus -p Parts.model -o Supermatrix.fa```
 Concatenating using a file: ```pxcat -f file.txt -p Parts.model -o Supermatrix.fa```
 
-This will create a file called Supermatrix.fa with the sequences concatenated in the order they would appear if you type ls on the command line. It will also create a partition file called partitions.model that can be used with RAxML. To force uppercase of the resulting alignment, use the `-u`argument.
-
 * **pxclsq**: cleanseqs (clean sites based on missing or ambiguous data)
 
-This is a sequence alignment cleaning program, designed to help you rapidly remove sites containing ambiguous and missing data from an alignment file. The program requires you to specify a file you want cleaned and the proportion of data in individual columns that must be non-ambiguous. An example would be if you want no missing data, you could run it as follows.
+This is a sequence alignment cleaning program, designed to clean based on column occupancy. The proportion you specify with ```-p``` will be the minimum proportion required to be in the column. So if you specify 0.1, then the column will have to have at least 10% occupancy. Assuming a sequence has not more characters, phyx will remove that sequence from the cleaned alignment.
+
 ```
-pxclsq -s Alignment -p 1.0
+-s The name of your sequence file
+-o The name of the output file
+-p The proportion column occupancy required
+-a Specify if you data is amino acids
 ```
+
+Example where an amino acid alignment needs a minimum of 10% occupancy: ```pxclsq -s Alignment -p 0.1 -a```
+
 * **pxaa2cdn**: converts AA alignment and unaligned nucleotide to codon alignment
 
 This is a program that lets you change an unaligned nucleotide sequence into its corresponding codon alignment. This is useful for calculating Ka/Ks values and any other analyses that require the nucleotides be aligned by codon. The program requires an aligned amino acid file and the corresponding unaligned nucleotide file. Any sequences that are found in one file and not the other are removed.
