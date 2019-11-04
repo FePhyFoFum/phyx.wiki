@@ -189,10 +189,18 @@ pxclsq -s Alignment -p 1.0
 ```
 * **pxaa2cdn**: converts AA alignment and unaligned nucleotide to codon alignment
 
-This is a program that lets you give an amino acid alignment and an unaligned nucleotide sequence. The nucleotide sequence will then be turned into a codon alignment based on the amino acid alignment. The sequences in the amino acid alignment do not need to be in the same order as the nucleotide file.
+This is a program that lets you change an unaligned nucleotide sequence into its corresponding codon alignment. This is useful for calculating Ka/Ks values and any other analyses that require the nucleotides be aligned by codon. The program requires an aligned amino acid file and the corresponding unaligned nucleotide file. Any sequences that are found in one file and not the other are removed.
+
+options:
 ```
-pxaa2cdn -a AA_Alignment.fa -n Unaligned_Nucleotide.fa -o CDN_aln.fa
+-a aligned amino acid file
+-n unaligned nucleotide file
+-r remove the last codon
+-o outfile
 ```
+
+EX: ```pxaa2cdn -a AA_Alignment.fa -n Unaligned_Nucleotide.fa -o CDN_aln.fa```
+
 * **pxupgma**: builds a basic upgma tree
 
 This is a basic upgma tree builder, definitely not for making publishable trees, it's here because there are not many out there and it's useful if you're teaching a phylogenetics class and need an example of one of the earliest ways trees were made. It also prints the distance matrix to the screen.
