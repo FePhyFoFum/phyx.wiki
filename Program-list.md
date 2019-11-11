@@ -196,7 +196,7 @@ This is a sequence alignment cleaning program, designed to clean based on column
 -s The name of your sequence file
 -o The name of the output file
 -p The proportion column occupancy required
--a Specify if you data is amino acids
+-a Specify if your data is amino acids
 ```
 
 Example where an amino acid alignment needs a minimum of 10% occupancy: ```pxclsq -s Alignment -p 0.1 -a```
