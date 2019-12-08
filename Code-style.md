@@ -35,7 +35,7 @@ Class names should by mixed case (MyClassName)
 Function names should be lower case with underscores separating words. 
 
 ### Errors
-Print error message to `std::cerr`, not `std::cout`.
+Print error messages to `std::cerr`, not `std::cout`.
 
 ## Comments
 Useful comments (that don't repeat what is obvious from the code) are essential to make the code accessible to new coders. Short one liners should be with the standard // with longer comments within multi-line /**/
