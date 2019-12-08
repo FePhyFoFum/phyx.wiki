@@ -23,7 +23,7 @@ using std::endl;
 ...
 cout << "I don't like typing extra characters." << endl;
 ```
-This allows quicker implementation. But ideally these will converted to use the explicit namespace qualifications above.
+This allows quicker implementation. But ideally after successful testing that a method works these will converted to use the explicit namespace qualifications above.
 
 ### Variable names 
 Variable names should be lower case with underscores separating words (e.g., `num_taxa`). Member variables should have a trailing underscore (e.g., `num_taxa_`). 
