@@ -4,22 +4,38 @@ Here lies the information related to the style that governs the coding in phyx. 
 phyx is coded in C++ to take advantage of some of the standard library and some additional tools that are available in C++. In general though, it would be good to keep the structure of these simple (e.g., not a ton of virtual calls, deep inheritance, etc.). The classes that are created should also be made simple with the goal of a simple architecture. It will be necessary and beneficial to have classes, especially for common data types and calculators.
 
 ## Files
-In general, the functions and descriptions should be written in .cpp files. For every .cpp file there should be a header .h file. 
+In general, the functions and descriptions should be written in .cpp files. For every .cpp file (except main_*.cpp files) there should be a header .h file. 
 
 ## Names
 ### Namespaces
-For the time being, the following will _not_ be considered sacrilegious:
+Although originally used, the following:
 ```
 using namespace std;
 ```
+is no longer permitted. Instead, use explicit namespace qualifications, e.g.:
+```
+std::vector<std::string> vec;
+```
+If necessary, can use a `using` declaration, e.g.:
+```
+using std::cout;
+using std::endl;
+...
+cout << "I don't like typing extra characters." << endl;
+```
+This allows quicker implementation. But ideally these will converted to use the explicit namespace qualifications above.
+
 ### Variable names 
-Variable names should be lower case with underscores separating words. Member variables should have a trailing underscore. 
+Variable names should be lower case with underscores separating words (e.g., `num_taxa`). Member variables should have a trailing underscore (e.g., `num_taxa_`). 
 
 ### Class names (type names)
 Class names should by mixed case (MyClassName)
 
 ### Function names
 Function names should be lower case with underscores separating words. 
+
+### Errors
+Print error message to `std::cerr`, not `std::cout`.
 
 ## Comments
 Useful comments (that don't repeat what is obvious from the code) are essential to make the code accessible to new coders. Short one liners should be with the standard // with longer comments within multi-line /**/
