@@ -11,8 +11,9 @@ Usage: pxfqfilt [OPTION]... [FILE]...
  -m, --mean=VALUE    mean value under which seqs are filtered
  -s, --seqf=FILE     input sequence file, stdin otherwise
  -o, --outf=FILE     output sequence file, stout otherwise
-     --help          display this help and exit
-     --version       display version and exit
+ -h  --help          display this help and exit
+ -V, --version       display version and exit
+ -C, --citation      display phyx citation and exit
 
 Report bugs to: <https://github.com/FePhyFoFum/phyx/issues>
 phyx home page: <https://github.com/FePhyFoFum/phyx>
