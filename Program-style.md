@@ -7,7 +7,7 @@ Filter fastq files by mean quality score and send
 result to standard output. Can read from stdin or file
 
 Usage: pxfqfilt [OPTION]... [FILE]...
-
+Options:
  -m, --mean=VALUE    mean value under which seqs are filtered
  -s, --seqf=FILE     input sequence file, stdin otherwise
  -o, --outf=FILE     output sequence file, stout otherwise
