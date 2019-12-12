@@ -30,10 +30,10 @@ so please format accordingly. (Of course with you as the author or added to the 
 **Note**: ```getopt``` strictly only allows one argument per option. To allow an arbitrary number of arguments (say, specifying the input as: ```-s *.NEX```), see the hack [here](https://gist.github.com/josephwb/5c98e40ab2cba892c35b).
  
 ## Man pages
-If you do this as above, then manpages can be created automatically with `help2man` command. This will be added to the `Makefile.in` soon.
+If you do this as above, then manpages can be created automatically with `help2man` command. This is currently accomplished with the script `generate_manpages.py`. When adding new programs, make sure to generate the manpage and add `cat man/$@.1.in > man/$@.1` to `Makefile.in` (see existing programs for an example).
 
 ## File types
 The file types that we support in all programs, where relevant (not that we support tree files in sequence programs), include fasta, fastq, phylip (extended), nexus, nexml (soon), and newick. For the most part, you don't have to specify the file as the programs should be detecting them. 
 
 ## Input/Output
-Because most people use files, input and output files need to be supported. However, we will also support stdin/stdout in every file so that things can be piped. For an example of how to do this check `pxfqfilt`. 
+Because most people use files, input and output files need to be supported. However, we will also support stdin/stdout in every file so that things can be piped. For an example of how to do this check `pxfqfilt`. If a procedure can possibly be executed in a stream (e.g., recoding), the program should be written with this goal. For example, do not read in and store an entire alignment if sequences can be processed individually; this will minimize the memory footprint significantly. In many cases, this will not be possible.
