@@ -286,6 +286,12 @@ By specifying a list of taxa, extract the induced subtree from a more comprehens
 ```
 pxtrt -t tree_file -n taxon_1,taxon_2,taxon_3,taxon_5,taxon_8,taxon_13,taxon_21,taxon_34,taxon_55,taxon_89
 ```
+* **pxmono**: monophyly tester
+
+Check whether a list of taxa form a monophyletic clade in a tree (or set of trees). The terminal taxa can be specified either with a comma separated list (`-n`) or from a file (one name per line; `-f`).
+```
+pxmono -t tree_file -n taxon_1,taxon_2,taxon_3
+```
 
 # Programs in development
 * **pxnprs**: calculate a time calibrated tree with NPRS
