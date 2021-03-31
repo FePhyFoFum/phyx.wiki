@@ -31,7 +31,7 @@ pxbdsim -e 100 -s -b 1 -d 0.5 -o output_tree_file
 
 This program takes in a tree file and prints out all the bipartitions that compose the tree.
 ```
-pxbp -t Tree.tre -o bp_output
+pxbp -t tree_file -o bp_output
 ```
 * **pxbpsq**: prints out bipartions from a sequence file
 * **pxboot**: sequence alignment resampling (bootstrap or jackknife)
@@ -47,6 +47,12 @@ Example bootstrap:
 pxboot -s Alignment -p parts -o output_of_bootstrap
 ```
 where 'parts' above is a RAxML-style partition file so that conserved-partition bootstrapping can be accomplished.
+* **pxcolt**: collapse poorly-supported edges
+
+This program collapses edges below some support threshold `-l`. This threshold given as a proportion, even if support values are not; e.g., if all edges below a support value of 70 are to be collapsed, specify `-l 0.7`.
+```
+pxcolt -t tree_file -l threshold
+```
 * **pxconsq**: a consensus sequence constructor for an alignment
 ```
 pxconsq -s Alignment
@@ -73,7 +79,7 @@ pxlog -t tree_files -b some_burnin -n some_thinning
 
 Prints summary information about trees, including whether it is rooted/binary/ultrametric, number of terminals, tree length, etc.
 ```
-pxlstr -t Tree.tre
+pxlstr -t tree_file
 ```
 * **pxlssq**: information about seqs in a file (like ls but for a seq file)
 
