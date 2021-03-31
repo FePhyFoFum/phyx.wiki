@@ -182,6 +182,13 @@ This is a simple alignment program that performs an analysis of pairwise alignme
 pxnw -s Alignment.aln
 ```
 
+* **pxpoly**: a polytomy sampler that generates a binary tree.
+
+This program randomly samples 2 descendant lineages from each polytomy in a tree to generate a fully binary tree. Currently restricted to rooted trees.
+```
+pxpoly -t tree_file
+```
+
 * **pxrecode**: a sequence alignment recoder. Currently only to RY-coding, but more coming.
 
 This program will recode a nucleotide alignment using any combination of the recognized recoding schemes: R (A|G), Y (C|T), S (C|G), W (A|T), M (A|C), K (G|T), B (C|G|T), D (A|G|T), H (A|C|T), V (A|C|G). Recoding schemes (e.g., `RY', `SW', `MK', etc.) are specified with the \texttt{-r} argument. If no scheme is provided, RY-coding is used by default.
