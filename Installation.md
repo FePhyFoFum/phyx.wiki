@@ -123,6 +123,7 @@ These instructions work for most ubuntu versions as well as debian.
         ./configure
         make
         python run_tests.py
-If you want to install it so it is available anywhere in your system, do:
+
+	If you want to install it so it is available anywhere in your system, do:
 
         sudo make install
