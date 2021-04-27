@@ -24,7 +24,7 @@ The instructions below assume homebrew, which is convenient for dealing with dep
 
 		brew install armadillo
 
-or
+	or
 
 		cd phyx/deps
 		tar -xzf armadillo-7.400.2.tgz
