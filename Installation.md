@@ -85,7 +85,7 @@ The instructions below assume homebrew, which is convenient for dealing with dep
         python run_tests.py
         sudo make install
 
-and all the programs should compile without issue. 
+	and all the programs should compile without issue. 
 
 
 ## Linux install
