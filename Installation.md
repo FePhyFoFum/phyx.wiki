@@ -108,7 +108,8 @@ These instructions work for most ubuntu versions as well as debian.
 	On debian it was necessary to use backports:
 
         sudo apt-get -t jessie-backports install libarmadillo-dev
-If that is not possible, compile the provided code:
+
+	If that is not possible, compile the provided code:
 
         cd phyx/deps
         tar -xvzf armadillo-7.400.2.tgz
