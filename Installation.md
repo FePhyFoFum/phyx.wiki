@@ -47,7 +47,7 @@ The instructions below assume homebrew, which is convenient for dealing with dep
 
 	If you want to install it so it is available anywhere in your system, do:
 
-        	sudo make install
+        sudo make install
 
 ### Install with HPC GCC (advanced instructions)
 1. Install gcc and gfortran. Download gcc-6.2-bin.tar.gz or more recent from http://hpc.sourceforge.net/. Install with:
